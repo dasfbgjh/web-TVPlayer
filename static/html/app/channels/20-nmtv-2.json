@@ -1,0 +1,26 @@
+{
+  "tag": "nmtv",
+  "name": "西藏",
+  "channels": [
+    {
+      "name": "拉萨藏语综合",
+      "url": "https://tvfile.lasatv.cn/nmip-media/channellive/channel104335/playlist.m3u8"
+    },
+    {
+      "name": "拉萨综合",
+      "url": "https://tvfile.lasatv.cn/nmip-media/channellive/channel101894/playlist.m3u8"
+    },
+    {
+      "name": "拉萨文化旅游",
+      "url": "https://tvfile.lasatv.cn/nmip-media/channellive/channel103157/playlist.m3u8"
+    },
+    {
+      "name": "日喀则汉语",
+      "url": "https://console.rkzrm.cn:20323/4.m3u8"
+    },
+    {
+      "name": "日喀则藏语",
+      "url": "https://console.rkzrm.cn:20323/8.m3u8"
+    }
+  ]
+}

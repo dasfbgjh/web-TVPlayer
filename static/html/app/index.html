@@ -45,7 +45,7 @@
             <div class="placeholder-inner" onmouseenter="showControls()" onmouseleave="hideControls()"
                 onmousemove="showControls()">
                 <div class="controls-overlay" id="controls">
-                    <div class="progress-bar" id="progressBar" onclick="seekTo(event)">
+                    <div class="progress-bar" id="progressBar" onpointerdown="startSeek(event)">
                         <div class="progress-fill" id="progressFill">
                             <div class="progress-thumb" id="progressThumb"></div>
                         </div>
@@ -74,15 +74,21 @@
                         </div>
                         <div class="ctrl-spacer"></div>
                         <div class="volume-group">
-                            <div class="volume-slider" id="volumeSlider" onclick="setVolume(event)">
+                            <div class="volume-slider" id="volumeSlider" onpointerdown="startVolume(event)">
                                 <div class="volume-fill" id="volumeFill">
                                     <div class="volume-thumb" id="volumeThumb"></div>
                                 </div>
                             </div>
                             <span class="volume-value" id="volumeValue">100</span>
                         </div>
-                        <span class="quality-badge" id="qualityBadge" onclick="cycleQuality()">--</span>
-                        <span class="rate-badge" id="rateBadge" onclick="cycleRate()">1x</span>
+                        <div class="badge-group">
+                            <span class="quality-badge" id="qualityBadge" onclick="toggleBadgeMenu('quality')">--</span>
+                            <div class="badge-menu" id="qualityMenu"></div>
+                        </div>
+                        <div class="badge-group">
+                            <span class="rate-badge" id="rateBadge" onclick="toggleBadgeMenu('rate')">1x</span>
+                            <div class="badge-menu" id="rateMenu"></div>
+                        </div>
                         <button class="ctrl-btn" onclick="toggleFullscreen()" title="全屏">
                             <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5">
                                 <polyline points="2,6 2,2 6,2" />
@@ -93,24 +99,72 @@
                         </button>
                     </div>
                 </div>
-
-                <div class="sidebar open" id="sidebar">
-                    <div id="categoryTabs"
-                        style="display:flex;flex-wrap:wrap;gap:2px;padding:4px 8px;border-bottom:1px solid var(--border);max-height:120px;overflow-y:auto;">
-                    </div>
-                    <div class="sidebar-content" id="sidebarContent">
-                        <div id="programsPanel"></div>
-                    </div>
-                </div>
-                <div class="sidebar-collapse open" id="sidebarCollapse" onclick="toggleSidebar()" title="节目列表">
-                    <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5">
-                        <polyline points="7,1 3,5 7,9" />
-                    </svg>
-                </div>
             </div>
+        </div>
+
+        <div class="sidebar open" id="sidebar">
+            <div id="categoryTabs"></div>
+            <div class="sidebar-tabs">
+                <div class="sidebar-tab active" id="channelTab" onclick="switchSidebarMode('channel')">频道</div>
+                <div class="sidebar-tab" id="episodeTab" onclick="switchSidebarMode('episode')">选集</div>
+            </div>
+            <div class="sidebar-content" id="sidebarContent">
+                <div id="programsPanel"></div>
+                <div id="episodesPanel" style="display:none;"></div>
+            </div>
+        </div>
+        <div class="sidebar-collapse open" id="sidebarCollapse" onclick="toggleSidebar()" title="节目列表">
+            <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.5">
+                <polyline points="7,1 3,5 7,9" />
+            </svg>
         </div>
     </div>
 
+    <script>
+        window.CHANNEL_FILES = [
+            'channels/10-cctv-live.json',
+            'channels/10-cctv-ws.json',
+            'channels/10-cctv.json',
+            'channels/10-live-chunwan.json',
+            'channels/10-live-difang.json',
+            'channels/10-live-qita.json',
+            'channels/10-live-weishi.json',
+            'channels/10-live-yangshi.json',
+            'channels/10-live-zhibozhongguo.json',
+            'channels/10-movie.json',
+            'channels/20-ahtv.json',
+            'channels/20-beijing.json',
+            'channels/20-fujian.json',
+            'channels/20-gansu.json',
+            'channels/20-gdtv.json',
+            'channels/20-guizhou.json',
+            'channels/20-gxtv.json',
+            'channels/20-hainan.json',
+            'channels/20-hebei.json',
+            'channels/20-hlj.json',
+            'channels/20-hntv-2.json',
+            'channels/20-hntv.json',
+            'channels/20-hubei.json',
+            'channels/20-jiaoyu.json',
+            'channels/20-jltv.json',
+            'channels/20-jstv.json',
+            'channels/20-jxntv.json',
+            'channels/20-ningxia.json',
+            'channels/20-nmtv-2.json',
+            'channels/20-nmtv.json',
+            'channels/20-qignhai.json',
+            'channels/20-sctv.json',
+            'channels/20-sdtv.json',
+            'channels/20-shanghai.json',
+            'channels/20-shanxi.json',
+            'channels/20-shaoer.json',
+            'channels/20-shenzhen.json',
+            'channels/20-sxtv.json',
+            'channels/20-xjtvs.json',
+            'channels/20-yunnan.json',
+            'channels/20-zj.json',
+        ];
+    </script>
     <script src="window.js"></script>
     <script src="index.js"></script>
 </body>

@@ -1,0 +1,130 @@
+{
+  "tag": "gdtv",
+  "name": "广东",
+  "channels": [
+    {
+      "name": "广东卫视",
+      "url": "https://www.gdtv.cn/tvChannelDetail/43"
+    },
+    {
+      "name": "广东4K超高清",
+      "url": "https://www.gdtv.cn/tvChannelDetail/16"
+    },
+    {
+      "name": "广东经典电视剧",
+      "url": "https://www.gdtv.cn/tvChannelDetail/100"
+    },
+    {
+      "name": "广东珠江",
+      "url": "https://www.gdtv.cn/tvChannelDetail/44"
+    },
+    {
+      "name": "广东新闻",
+      "url": "https://www.gdtv.cn/tvChannelDetail/45"
+    },
+    {
+      "name": "广东民生",
+      "url": "https://www.gdtv.cn/tvChannelDetail/48"
+    },
+    {
+      "name": "广东体育",
+      "url": "https://www.gdtv.cn/tvChannelDetail/47"
+    },
+    {
+      "name": "大湾区卫视",
+      "url": "https://www.gdtv.cn/tvChannelDetail/51"
+    },
+    {
+      "name": "大湾区卫视（海外版）",
+      "url": "https://www.gdtv.cn/tvChannelDetail/46"
+    },
+    {
+      "name": "广东影视",
+      "url": "https://www.gdtv.cn/tvChannelDetail/53"
+    },
+    {
+      "name": "广东南方购物",
+      "url": "https://www.gdtv.cn/tvChannelDetail/42"
+    },
+    {
+      "name": "广东现代教育",
+      "url": "https://www.gdtv.cn/tvChannelDetail/111"
+    },
+    {
+      "name": "广东岭南戏曲",
+      "url": "https://www.gdtv.cn/tvChannelDetail/15"
+    },
+    {
+      "name": "广东移动",
+      "url": "https://www.gdtv.cn/tvChannelDetail/74"
+    },
+    {
+      "name": "广东纪录片",
+      "url": "https://www.gdtv.cn/tvChannelDetail/94"
+    },
+    {
+      "name": "广州综合",
+      "url": "https://app.gztv.com/plusshare/?a=1#/tvDetail?code=3001"
+    },
+    {
+      "name": "广州新闻",
+      "url": "https://app.gztv.com/plusshare/?a=2#/tvDetail?code=3002"
+    },
+    {
+      "name": "广州南国都市",
+      "url": "https://app.gztv.com/plusshare/?a=3#/tvDetail?code=3003"
+    },
+    {
+      "name": "广州法制",
+      "url": "https://app.gztv.com/plusshare/?a=4#/tvDetail?code=3004"
+    },
+    {
+      "name": "东莞新闻综合",
+      "url": "https://dgrtv.sun0769.com/index.php/online2/4?utaot=1"
+    },
+    {
+      "name": "东莞生活资讯",
+      "url": "https://dgrtv.sun0769.com/index.php/online2/5?utaot=1"
+    },
+    {
+      "name": "河源综合",
+      "url": "https://tmpstream.hyrtv.cn/xwzh/sd/live.m3u8"
+    },
+    {
+      "name": "河源公共",
+      "url": "https://tmpstream.hyrtv.cn/hygg/sd/live.m3u8"
+    },
+    {
+      "name": "清远新闻综合",
+      "url": "https://www.qyrb.cn/tv/rM834x3d5a.html"
+    },
+    {
+      "name": "韶关新闻综合",
+      "url": "https://www.sgmsw.cn/v/tv?spm=0.0.0.0.HGiuAr&id=SB05RIYZOU8JR418AUQOF62CAJQ08D0E"
+    },
+    {
+      "name": "揭阳公共",
+      "url": "https://ap.jyrtv.tv/application/tvradio/h5/detail.html?type=tv&id=11"
+    },
+    {
+      "name": "揭阳生活",
+      "url": "https://ap.jyrtv.tv/application/tvradio/h5/detail.html?type=tv&id=12"
+    },
+    {
+      "name": "凤凰卫视资讯台",
+      "url": "https://www.fengshows.com/live?tag=0"
+    },
+    {
+      "name": "凤凰卫视中文台",
+      "url": "https://www.fengshows.com/live?tag=1"
+    },
+    {
+      "name": "凤凰卫视香港台",
+      "url": "https://www.fengshows.com/live?tag=2"
+    },
+    {
+      "name": "香港卫视",
+      "url": "http://www.hkstv.tv/index/live/channel/.html"
+    }
+  ]
+}

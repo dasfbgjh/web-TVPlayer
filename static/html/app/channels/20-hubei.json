@@ -1,0 +1,102 @@
+{
+  "tag": "hubei",
+  "name": "湖北",
+  "channels": [
+    {
+      "name": "湖北卫视",
+      "url": "https://news.hbtv.com.cn/app/tv/431"
+    },
+    {
+      "name": "湖北经视",
+      "url": "https://news.hbtv.com.cn/app/tv/432"
+    },
+    {
+      "name": "湖北综合",
+      "url": "https://news.hbtv.com.cn/app/tv/433"
+    },
+    {
+      "name": "湖北影视",
+      "url": "https://news.hbtv.com.cn/app/tv/435"
+    },
+    {
+      "name": "湖北生活",
+      "url": "https://news.hbtv.com.cn/app/tv/436"
+    },
+    {
+      "name": "湖北教育",
+      "url": "https://news.hbtv.com.cn/app/tv/437"
+    },
+    {
+      "name": "湖北垄上",
+      "url": "https://news.hbtv.com.cn/app/tv/438"
+    },
+    {
+      "name": "十堰新闻综合",
+      "url": "https://www.syiptv.com/tv?station_id=1"
+    },
+    {
+      "name": "十堰经济旅游",
+      "url": "https://www.syiptv.com/tv?station_id=3"
+    },
+    {
+      "name": "孝感新闻综合",
+      "url": "https://share.xgrb.cn/live_details?newsid=25009136_xgrb"
+    },
+    {
+      "name": "孝感生活",
+      "url": "https://share.xgrb.cn/live_detail?newsid=25009684_xgrb"
+    },
+    {
+      "name": "荆州新闻综合",
+      "url": "http://m-jingzhou.cjyun.org/dszb"
+    },
+    {
+      "name": "咸宁综合",
+      "url": "https://app.cjyun.org.cn/video/videojs/index?site_id=10140&id=91&page=canvas&live_type=1&ujs=X3R2RnVuYy5mdWxsc2NyZWVuVygidmlkZW8iKQ=="
+    },
+    {
+      "name": "咸宁经济生活",
+      "url": "https://app.cjyun.org.cn/video/videojs/index?site_id=10140&id=91&page=canvas&live_type=1&ujs=JCQoJy52aWRlby1saXN0IC5saScpLmZpbHRlcihmdW5jdGlvbigpIHtyZXR1cm4gJCh0aGlzKS50ZXh0KCkudHJpbSgpID09PSAn57uP5rWO55Sf5rS7Jzt9KS5jbGljaygpO190dkZ1bmMuZnVsbHNjcmVlblcoInZpZGVvIik="
+    },
+    {
+      "name": "宜昌三峡综合",
+      "url": "https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8"
+    },
+    {
+      "name": "宜昌三峡旅游生活",
+      "url": "https://liveplay.ycrmt.cn/sxgd/lysh.m3u8"
+    },
+    {
+      "name": "荆门新闻综合",
+      "url": "http://cjy.jptnews.cn/p/353048.html"
+    },
+    {
+      "name": "荆门科教文旅",
+      "url": "http://cjy.jptnews.cn/p/353049.html"
+    },
+    {
+      "name": "襄阳综合",
+      "url": "https://xiangyang.cjyun.org/app/streamradio/142?u-link=1"
+    },
+    {
+      "name": "襄阳经济生活",
+      "url": "https://xiangyang.cjyun.org/app/streamradio/138?u-link=1"
+    },
+    {
+      "name": "襄阳公共",
+      "url": "https://xiangyang.cjyun.org/app/streamradio/130?u-link=1"
+    },
+    {
+      "name": "随州综合",
+      "url": "http://m-suizhou.cjyun.org/dsgb?20220318"
+    },
+    {
+      "name": "随州农村",
+      "url": "http://m-suizhou.cjyun.org/dsgb?20220318&ujs=JCQoJyN2aWRlb193cmFwIGxpJykuZmlsdGVyKGZ1bmN0aW9uKCkge3JldHVybiAkJCh0aGlzKS50ZXh0KCkudHJpbSgpID09PSAn6ZqP5bee5Yac5p2RJzt9KS5jbGljaygpOw=="
+    },
+    {
+      "name": "恩施文旅",
+      "url": "https://web.guangdianyun.tv/tv/1811?uin=3179"
+    }
+  ]
+}

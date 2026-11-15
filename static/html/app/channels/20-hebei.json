@@ -1,0 +1,74 @@
+{
+  "tag": "hebei",
+  "name": "河北",
+  "channels": [
+    {
+      "name": "河北卫视",
+      "url": "https://web.cmc.hebtv.com/cms/rmt0336_html/19/19js/st/xdszb/10524916.shtml"
+    },
+    {
+      "name": "河北经济生活",
+      "url": "https://web.cmc.hebtv.com/cms/rmt0336_html/19/19js/st/xdszb/10516507.shtml?share=true"
+    },
+    {
+      "name": "河北三农",
+      "url": "https://web.cmc.hebtv.com/cms/rmt0336_html/19/19js/st/xdszb/10516508.shtml?share=true"
+    },
+    {
+      "name": "河北都市",
+      "url": "https://web.cmc.hebtv.com/cms/rmt0336_html/19/19js/st/xdszb/10516509.shtml?share=true"
+    },
+    {
+      "name": "河北影视剧",
+      "url": "https://web.cmc.hebtv.com/cms/rmt0336_html/19/19js/st/xdszb/10516510.shtml?share=true"
+    },
+    {
+      "name": "河北少儿科教",
+      "url": "https://web.cmc.hebtv.com/cms/rmt0336_html/19/19js/st/xdszb/10516511.shtml?share=true"
+    },
+    {
+      "name": "河北文旅·公共",
+      "url": "https://web.cmc.hebtv.com/cms/rmt0336_html/19/19js/st/xdszb/10516512.shtml?share=true"
+    },
+    {
+      "name": "沧州新闻综合",
+      "url": "https://www.czgd.tv/Article/des?infoid=32768&modelid=3"
+    },
+    {
+      "name": "沧州公共",
+      "url": "https://www.czgd.tv/Article/des?infoid=32769&modelid=3"
+    },
+    {
+      "name": "沧州影视",
+      "url": "https://www.czgd.tv/Article/des?infoid=32770&modelid=3"
+    },
+    {
+      "name": "衡水综合",
+      "url": "https://app.hsrtv.cn/web/teletv/tv_content_1.html"
+    },
+    {
+      "name": "衡水公共",
+      "url": "https://app.hsrtv.cn/web/teletv/tv_content_4.html"
+    },
+    {
+      "name": "邢台公共",
+      "url": "https://www.xttv.com.cn/index/channel/index/id/62.html"
+    },
+    {
+      "name": "邢台城市生活",
+      "url": "https://www.xttv.com.cn/index/channel/index/id/64html"
+    },
+    {
+      "name": "石家庄新闻综合",
+      "url": "https://plusshare.sjzntv.cn/?_hgOutLink=live/livedetail&channel_id=4"
+    },
+    {
+      "name": "石家庄城市服务",
+      "url": "https://plusshare.sjzntv.cn/?_hgOutLink=live/livedetail&channel_id=5"
+    },
+    {
+      "name": "石家庄文化娱乐",
+      "url": "https://plusshare.sjzntv.cn/?_hgOutLink=live/livedetail&channel_id=6"
+    }
+  ]
+}

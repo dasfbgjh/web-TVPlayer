@@ -1,0 +1,94 @@
+{
+  "tag": "shanxi",
+  "name": "陕西",
+  "channels": [
+    {
+      "name": "陕西卫视",
+      "url": "http://live.snrtv.com/star"
+    },
+    {
+      "name": "农林卫视",
+      "url": "http://live.snrtv.com/nl"
+    },
+    {
+      "name": "陕西新闻资讯",
+      "url": "http://live.snrtv.com/1"
+    },
+    {
+      "name": "陕西都市青春",
+      "url": "http://live.snrtv.com/2"
+    },
+    {
+      "name": "陕西银龄",
+      "url": "http://live.snrtv.com/3"
+    },
+    {
+      "name": "陕西秦腔",
+      "url": "http://live.snrtv.com/5"
+    },
+    {
+      "name": "陕西体育休闲",
+      "url": "http://live.snrtv.com/7"
+    },
+    {
+      "name": "陕西移动电视",
+      "url": "http://www.sxtvs.com/sxtvs_ydpd/index.html"
+    },
+    {
+      "name": "西安新闻综合",
+      "url": "https://v.xiancity.cn/folder8/folder39/folder29/m/"
+    },
+    {
+      "name": "西安都市",
+      "url": "https://v.xiancity.cn/folder8/folder39/folder30/m/"
+    },
+    {
+      "name": "西安商务资讯",
+      "url": "https://v.xiancity.cn/folder8/folder39/folder31/m/"
+    },
+    {
+      "name": "西安戏剧影视",
+      "url": "https://v.xiancity.cn/folder8/folder39/folder32/m/"
+    },
+    {
+      "name": "西安丝路",
+      "url": "https://v.xiancity.cn/folder8/folder39/folder33/m/"
+    },
+    {
+      "name": "铜川综合",
+      "url": "https://www.tcsrm.cn/tvradio/tczhpd.html"
+    },
+    {
+      "name": "铜川公共",
+      "url": "https://www.tcsrm.cn/tvradio/tcggpd.html"
+    },
+    {
+      "name": "榆林综合",
+      "url": "https://49c1f938208318cdf8288bc36b62472a.livehwc4.com/hplayer1.juyun.tv/camera/186023110.m3u8"
+    },
+    {
+      "name": "榆林文化旅游",
+      "url": "https://49c1f938208318cdf8288bc36b62472a.livehwc4.com/hplayer1.juyun.tv/camera/186022194.m3u8"
+    },
+    {
+      "name": "商洛综合",
+      "url": "https://player4.juyun.tv/camera/171844138.m3u8"
+    },
+    {
+      "name": "延安综合",
+      "url": "https://srs.yanews.cn/video/YATV-1/index.m3u8"
+    },
+    {
+      "name": "延安公共",
+      "url": "https://srs.yanews.cn/video/YATV-2/index.m3u8"
+    },
+    {
+      "name": "咸阳综合",
+      "url": "https://www.sxxynews.com.cn/tvradio/xyzhpd.html"
+    },
+    {
+      "name": "咸阳公共",
+      "url": "https://www.sxxynews.com.cn/tvradio/xyggpd.html"
+    }
+  ]
+}

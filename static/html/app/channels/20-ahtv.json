@@ -1,0 +1,86 @@
+{
+  "tag": "ahtv",
+  "name": "安徽",
+  "channels": [
+    {
+      "name": "安徽卫视",
+      "url": "https://www.ahtv.cn/folder9000/folder20193?channelIndex=0"
+    },
+    {
+      "name": "安徽经济生活",
+      "url": "https://www.ahtv.cn/folder9000/folder20193?channelIndex=1"
+    },
+    {
+      "name": "安徽综艺·体育",
+      "url": "https://www.ahtv.cn/folder9000/folder20193?channelIndex=2"
+    },
+    {
+      "name": "安徽国际",
+      "url": "https://www.ahtv.cn/folder9000/folder20193?channelIndex=6"
+    },
+    {
+      "name": "安徽影视",
+      "url": "https://www.ahtv.cn/folder9000/folder20193?channelIndex=3"
+    },
+    {
+      "name": "安徽公共",
+      "url": "https://www.ahtv.cn/folder9000/folder20193?channelIndex=4"
+    },
+    {
+      "name": "安徽农业·科教",
+      "url": "https://www.ahtv.cn/folder9000/folder20193?channelIndex=5"
+    },
+    {
+      "name": "安徽移动电视",
+      "url": "https://www.ahtv.cn/folder9000/folder20193?channelIndex=7"
+    },
+    {
+      "name": "阜阳新闻综合",
+      "url": "https://web.guangdianyun.tv/tv/2851?uin=2577"
+    },
+    {
+      "name": "阜阳教育",
+      "url": "https://web.guangdianyun.tv/tv/2852?uin=2577"
+    },
+    {
+      "name": "阜阳生活",
+      "url": "https://web.guangdianyun.tv/tv/2853?uin=2577"
+    },
+    {
+      "name": "阜阳都市文艺",
+      "url": "https://web.guangdianyun.tv/tv/2854?uin=2577"
+    },
+    {
+      "name": "芜湖新闻综合",
+      "url": "https://www.wuhubtv.com/folder1194/"
+    },
+    {
+      "name": "芜湖生活",
+      "url": "https://www.wuhubtv.com/folder1194/?ujs=JCQoJy5uYXZMaXN0IGFbdGl0bGU9IueUn+a0u+mikemBkyJdJykuY2xpY2soKQ=="
+    },
+    {
+      "name": "亳州综合",
+      "url": "https://www.ahbztv.com/televisi0n.html"
+    },
+    {
+      "name": "亳州农村",
+      "url": "https://www.ahbztv.com/televisi0n.html?ujs=JCQoJyNjaGFubmVsIC5zd2lwZXItc2xpZGUnKS5maWx0ZXIoZnVuY3Rpb24oKSB7cmV0dXJuICQkKHRoaXMpLnRleHQoKS50cmltKCkgPT09ICflhpzmnZHpopHpgZMnO30pLmNsaWNrKCk="
+    },
+    {
+      "name": "淮北新闻综合",
+      "url": "https://vms-x.hbnews.net/video/xwzh/index.m3u8"
+    },
+    {
+      "name": "淮北经济生活",
+      "url": "https://vms-x.hbnews.net/video/JJSH/index.m3u8"
+    },
+    {
+      "name": "宿州新闻综合",
+      "url": "https://live.ahsz.tv/video/s10001-szzh/index.m3u8"
+    },
+    {
+      "name": "宿州科教生活",
+      "url": "https://live.ahsz.tv/video/s10001-kxjy/index.m3u8"
+    }
+  ]
+}

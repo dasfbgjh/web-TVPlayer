@@ -1,0 +1,46 @@
+{
+  "tag": "jiaoyu",
+  "name": "教育",
+  "channels": [
+    {
+      "name": "中国教育1 综合",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600171827"
+    },
+    {
+      "name": "中国教育1",
+      "url": "https://tv.gxtv.cn/channel/channelivePlay_ffa6b6e1b32b4a16a73eb3ef66f8bfc7.html"
+    },
+    {
+      "name": "中国教育2 空中课堂",
+      "url": "https://tv.gxtv.cn/channel/channelivePlay_80d0ffb42c114eaf9663708629ff0a3e.html"
+    },
+    {
+      "name": "中国教育4 职业教育",
+      "url": "https://tv.gxtv.cn/channel/channelivePlay_67eace939278435bb4bca90800fb4225.html"
+    },
+    {
+      "name": "山东教育",
+      "url": "https://www.sdetv.com.cn/edu/pc/live/index.html"
+    },
+    {
+      "name": "上海教育",
+      "url": "https://www.setv.sh.cn/#/tvshow"
+    },
+    {
+      "name": "武汉教育",
+      "url": "https://ronghehao-h5.whjyapp.com/#/pages/live/tv"
+    },
+    {
+      "name": "昆明教育",
+      "url": "https://kmjy.kmetv.com/application/tenma01ds_tvradio/view/web/#/"
+    },
+    {
+      "name": "郑州教育",
+      "url": "https://livezzutv.chinamcache.com/live/zb02.m3u8"
+    },
+    {
+      "name": "平顶山教育",
+      "url": "http://219.150.204.175:81/hls/live1.m3u8"
+    }
+  ]
+}

@@ -241,6 +241,12 @@ bool Widget::changeZOrder( Widget *bottom, Widget *top ) {
     return true;
 }
 
+void Widget::toForeground() {
+    if ( !m_hwnd )
+        return;
+    SetForegroundWindow( m_hwnd );
+}
+
 void Widget::setClickThrough( bool enable ) {
     if ( !m_hwnd || m_clickThrough == enable )
         return;

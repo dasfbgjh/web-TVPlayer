@@ -1,0 +1,46 @@
+{
+  "tag": "ningxia",
+  "name": "宁夏",
+  "channels": [
+    {
+      "name": "宁夏卫视",
+      "url": "https://hls.ningxiahuangheyun.com/live/nxws1M.m3u8"
+    },
+    {
+      "name": "宁夏公共",
+      "url": "https://hls.ningxiahuangheyun.com/live/nxgg1M.m3u8"
+    },
+    {
+      "name": "宁夏经济",
+      "url": "https://hls.ningxiahuangheyun.com/live/nxjj1M.m3u8"
+    },
+    {
+      "name": "宁夏文旅",
+      "url": "https://hls.ningxiahuangheyun.com/live/nxwl1M.m3u8"
+    },
+    {
+      "name": "宁夏少儿",
+      "url": "https://hls.ningxiahuangheyun.com/live/nxse1M.m3u8"
+    },
+    {
+      "name": "银川公共",
+      "url": "https://www.qukanvideo.com/cloud/h5/1731639141671136?utaot=1"
+    },
+    {
+      "name": "银川生活",
+      "url": "https://www.qukanvideo.com/cloud/h5/1731638744888001?utaot=1"
+    },
+    {
+      "name": "银川文体",
+      "url": "https://www.qukanvideo.com/cloud/h5/1728443786945132?utaot=1"
+    },
+    {
+      "name": "石嘴山综合",
+      "url": "https://jrszs.szsnews.com/application/tenma01zx_eqlil/view/h5/index.html#/pages/artical/detail?id=336405&infoType=1&timestamp=1757849532239"
+    },
+    {
+      "name": "石嘴山公共",
+      "url": "https://jrszs.szsnews.com/application/tenma01zx_eqlil/view/h5/index.html#/pages/artical/detail?id=336406&infoType=1&timestamp=1757849613110"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "tag": "cctv-ws",
+  "name": "央视卫视",
+  "channels": [
+    {
+      "name": "湖南卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002475"
+    },
+    {
+      "name": "江苏卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002521"
+    },
+    {
+      "name": "上海东方卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002483"
+    },
+    {
+      "name": "浙江卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002520"
+    },
+    {
+      "name": "北京卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002309"
+    },
+    {
+      "name": "湖北卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002508"
+    },
+    {
+      "name": "广东卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002485"
+    },
+    {
+      "name": "广西卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002509"
+    },
+    {
+      "name": "黑龙江卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002498"
+    },
+    {
+      "name": "海南卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002506"
+    },
+    {
+      "name": "重庆卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002531"
+    },
+    {
+      "name": "深圳卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002481"
+    },
+    {
+      "name": "四川卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002516"
+    },
+    {
+      "name": "河南卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002525"
+    },
+    {
+      "name": "福建东南卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002484"
+    },
+    {
+      "name": "贵州卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002490"
+    },
+    {
+      "name": "江西卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002503"
+    },
+    {
+      "name": "辽宁卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002505"
+    },
+    {
+      "name": "安徽卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002532"
+    },
+    {
+      "name": "河北卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002493"
+    },
+    {
+      "name": "山东卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600002513"
+    },
+    {
+      "name": "天津卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600152137"
+    },
+    {
+      "name": "吉林卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190405"
+    },
+    {
+      "name": "陕西卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190400"
+    },
+    {
+      "name": "甘肃卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190408"
+    },
+    {
+      "name": "宁夏卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190737"
+    },
+    {
+      "name": "内蒙古卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190401"
+    },
+    {
+      "name": "云南卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190402"
+    },
+    {
+      "name": "山西卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190407"
+    },
+    {
+      "name": "青海卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190406"
+    },
+    {
+      "name": "西藏卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600190403"
+    },
+    {
+      "name": "新疆卫视",
+      "url": "https://www.yangshipin.cn/tv/home?pid=600152138"
+    }
+  ]
+}

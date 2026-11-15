@@ -1,0 +1,74 @@
+{
+  "tag": "gxtv",
+  "name": "广西",
+  "channels": [
+    {
+      "name": "广西旅游",
+      "url": "https://tv.gxtv.cn/channel/channelivePlay_f3335975f9fe11e88bcfe41f13b60c62.html"
+    },
+    {
+      "name": "广西都市",
+      "url": "https://tv.gxtv.cn/channel/channelivePlay_fdbaf085f9fe11e88bcfe41f13b60c62.html"
+    },
+    {
+      "name": "广西影视",
+      "url": "https://tv.gxtv.cn/channel/channelivePlay_5e923d82058e11e9ba67e41f13b60c62.html"
+    },
+    {
+      "name": "广西新闻",
+      "url": "https://tv.gxtv.cn/channel/channelivePlay_9dfd8600075811e9ba67e41f13b60c62.html"
+    },
+    {
+      "name": "广西国际",
+      "url": "https://tv.gxtv.cn/channel/channelivePlay_bfa17b64157f11e999f0e41f13b60c62.html"
+    },
+    {
+      "name": "广西移动电视",
+      "url": "https://tv.gxtv.cn/channel/channelivePlay_78dbfd44e6b74ab687204d2d8113cbf5.html"
+    },
+    {
+      "name": "南宁新闻综合",
+      "url": "https://www.nntv.cn/live/nntv_xw/"
+    },
+    {
+      "name": "南宁文旅生活",
+      "url": "https://www.nntv.cn/live/nntv_ds/"
+    },
+    {
+      "name": "南宁影视娱乐",
+      "url": "https://www.nntv.cn/live/nntv_ys/"
+    },
+    {
+      "name": "南宁公共",
+      "url": "https://www.nntv.cn/live/nntv_gg/"
+    },
+    {
+      "name": "桂林新闻综合",
+      "url": "https://guilinbcnew.zainanjing365.com/share/live/detailTv?resourceId=33&appscheme=gdmm-zaiguilin"
+    },
+    {
+      "name": "桂林科教旅游",
+      "url": "https://guilinbcnew.zainanjing365.com/share/live/detailTv?resourceId=35&appscheme=gdmm-zaiguilin"
+    },
+    {
+      "name": "桂林公共",
+      "url": "https://guilinbcnew.zainanjing365.com/share/live/detailTv?resourceId=34&appscheme=gdmm-zaiguilin"
+    },
+    {
+      "name": "北海新闻综合",
+      "url": "https://res.gxbhxww.cn/html/rft/live.html?channelId=389d764cf13244de97a30bc44161d235&type=1&siteId=c510269b15014be4aaf5aa6d2b92c629&shareAppId=c510269b15014be4aaf5aa6d2b92c629"
+    },
+    {
+      "name": "北海经济科教",
+      "url": "https://res.gxbhxww.cn/html/rft/live.html?channelId=51733cd2fd0548d288c3015ec3d0535b&type=1&siteId=c510269b15014be4aaf5aa6d2b92c629&shareAppId=c510269b15014be4aaf5aa6d2b92c629"
+    },
+    {
+      "name": "玉林新闻综合",
+      "url": "https://web.guangdianyun.tv/tv/3289?uin=4042"
+    },
+    {
+      "name": "玉林公共",
+      "url": "https://web.guangdianyun.tv/tv/3290?uin=4042"
+    }
+  ]
+}

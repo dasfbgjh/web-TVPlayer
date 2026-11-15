@@ -1,0 +1,66 @@
+{
+  "tag": "xjtvs",
+  "name": "新疆",
+  "channels": [
+    {
+      "name": "新疆1套",
+      "url": "https://www.xjtvs.com.cn/column/tv/434?channelId=1"
+    },
+    {
+      "name": "新疆2套",
+      "url": "https://www.xjtvs.com.cn/column/tv/434?channelId=3"
+    },
+    {
+      "name": "新疆3套",
+      "url": "https://www.xjtvs.com.cn/column/tv/434?channelId=4"
+    },
+    {
+      "name": "新疆4套",
+      "url": "https://www.xjtvs.com.cn/column/tv/434?channelId=16"
+    },
+    {
+      "name": "新疆5套",
+      "url": "https://www.xjtvs.com.cn/column/tv/434?channelId=17"
+    },
+    {
+      "name": "新疆7套",
+      "url": "https://www.xjtvs.com.cn/column/tv/434?channelId=21"
+    },
+    {
+      "name": "新疆8套",
+      "url": "https://www.xjtvs.com.cn/column/tv/434?channelId=23"
+    },
+    {
+      "name": "新建兵团卫视",
+      "url": "https://www.btzx.com.cn/2024new/new_zhibo/index.shtml"
+    },
+    {
+      "name": "八师石河子新闻综合",
+      "url": "http://www.shznews.com/TV.html"
+    },
+    {
+      "name": "克拉玛依汉语综合",
+      "url": "https://klmysjtzb.rcsxzx.com/hls/klmy1.m3u8"
+    },
+    {
+      "name": "克拉玛依维语综合",
+      "url": "https://klmysjtzb.rcsxzx.com/hls/klmy2.m3u8"
+    },
+    {
+      "name": "克拉玛依文化影视",
+      "url": "https://klmysjtzb.rcsxzx.com/hls/klmy3.m3u8"
+    },
+    {
+      "name": "哈密汉语综合",
+      "url": "https://tvpull.hmgbtv.com/hmtv/channel9cd66b3d5d258b2b/playlist.m3u8"
+    },
+    {
+      "name": "哈密维语综合",
+      "url": "https://tvpull.hmgbtv.com/hmtv/channel108259412c6a6711/playlist.m3u8"
+    },
+    {
+      "name": "哈密影视文艺",
+      "url": "https://tvpull.hmgbtv.com/hmtv/channelfb0e5c505477aa44/playlist.m3u8"
+    }
+  ]
+}

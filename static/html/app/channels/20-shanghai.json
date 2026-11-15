@@ -1,0 +1,34 @@
+{
+  "tag": "shanghai",
+  "name": "上海",
+  "channels": [
+    {
+      "name": "上海东方卫视",
+      "url": "https://live.kankanews.com/huikan?id=1"
+    },
+    {
+      "name": "上海新闻综合",
+      "url": "https://live.kankanews.com/huikan?id=2"
+    },
+    {
+      "name": "上海魔都眼",
+      "url": "https://live.kankanews.com/huikan?id=11"
+    },
+    {
+      "name": "上海第一财经",
+      "url": "https://live.kankanews.com/huikan?id=5"
+    },
+    {
+      "name": "上海新纪实",
+      "url": "https://live.kankanews.com/huikan?id=12"
+    },
+    {
+      "name": "上海都市",
+      "url": "https://live.kankanews.com/huikan?id=4"
+    },
+    {
+      "name": "上海五星体育",
+      "url": "https://live.kankanews.com/huikan?id=10"
+    }
+  ]
+}

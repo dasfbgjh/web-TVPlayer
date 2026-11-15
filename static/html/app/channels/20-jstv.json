@@ -1,0 +1,82 @@
+{
+  "tag": "jstv",
+  "name": "江苏",
+  "channels": [
+    {
+      "name": "江苏卫视",
+      "url": "https://live.jstv.com/?tag=江苏卫视"
+    },
+    {
+      "name": "江苏卫视4K超高清",
+      "url": "https://live.jstv.com/?tag=江苏卫视4K超高清"
+    },
+    {
+      "name": "江苏综艺",
+      "url": "https://live.jstv.com/?tag=江苏综艺"
+    },
+    {
+      "name": "江苏新闻",
+      "url": "https://live.jstv.com/?tag=江苏新闻"
+    },
+    {
+      "name": "江苏城市",
+      "url": "https://live.jstv.com/?tag=江苏城市"
+    },
+    {
+      "name": "江苏影视",
+      "url": "https://live.jstv.com/?tag=江苏影视"
+    },
+    {
+      "name": "江苏教育",
+      "url": "https://live.jstv.com/?tag=江苏教育"
+    },
+    {
+      "name": "江苏体育·休闲",
+      "url": "https://live.jstv.com/?tag=体育休闲"
+    },
+    {
+      "name": "江苏国际",
+      "url": "https://live.jstv.com/?tag=江苏国际"
+    },
+    {
+      "name": "苏州新闻综合",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv1.m3u8"
+    },
+    {
+      "name": "苏州社会经济",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv2.m3u8"
+    },
+    {
+      "name": "苏州电影娱乐",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv4.m3u8"
+    },
+    {
+      "name": "苏州生活资讯",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv5.m3u8"
+    },
+    {
+      "name": "苏州4K",
+      "url": "https://live-auth.51kandianshi.com/szgd/csztv4k_4k.m3u8"
+    },
+    {
+      "name": "南京新闻综合",
+      "url": "https://www.nbs.cn/live/?id=109152"
+    },
+    {
+      "name": "南京十八·生活",
+      "url": "https://www.nbs.cn/live/?id=110094"
+    },
+    {
+      "name": "南京教科",
+      "url": "https://www.nbs.cn/live/?id=109153"
+    },
+    {
+      "name": "南京文旅纪录",
+      "url": "https://www.nbs.cn/live/?id=110093"
+    },
+    {
+      "name": "南通新闻综合",
+      "url": "https://www.ntjoy.com/ntw/broadcastTvs.html?menuCode=ntw005"
+    }
+  ]
+}

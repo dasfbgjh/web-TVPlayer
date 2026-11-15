@@ -1,0 +1,46 @@
+{
+  "tag": "hainan",
+  "name": "海南",
+  "channels": [
+    {
+      "name": "海南卫视",
+      "url": "https://service-app.hnntv.cn/AppEngine/appinfo/STHaiNan/share.html?userId=1&appId=STHaiNan&userId=1&channelId=13"
+    },
+    {
+      "name": "三沙卫视",
+      "url": "https://service-app.hnntv.cn/AppEngine/appinfo/STHaiNan/share.html?userId=1&appId=STHaiNan&userId=1&channelId=5"
+    },
+    {
+      "name": "海南自贸",
+      "url": "https://service-app.hnntv.cn/AppEngine/appinfo/STHaiNan/share.html?userId=1&appId=STHaiNan&userId=1&channelId=1"
+    },
+    {
+      "name": "海南新闻",
+      "url": "https://service-app.hnntv.cn/AppEngine/appinfo/STHaiNan/share.html?userId=1&appId=STHaiNan&userId=1&channelId=3"
+    },
+    {
+      "name": "海南公共",
+      "url": "https://service-app.hnntv.cn/AppEngine/appinfo/STHaiNan/share.html?userId=1&appId=STHaiNan&userId=1&channelId=4"
+    },
+    {
+      "name": "海南文旅",
+      "url": "https://service-app.hnntv.cn/AppEngine/appinfo/STHaiNan/share.html?userId=1&appId=STHaiNan&userId=1&channelId=6"
+    },
+    {
+      "name": "海口综合",
+      "url": "https://hkbtv.cn/h5/#/pagesVideo/tvDetail?articleType=1&id=6414658595168719921&publishType=2"
+    },
+    {
+      "name": "海口生活娱乐",
+      "url": "https://hkbtv.cn/h5/#/pagesVideo/tvDetail?articleType=1&id=6414658595168719192&publishType=2"
+    },
+    {
+      "name": "海口城乡经济",
+      "url": "https://hkbtv.cn/h5/#/pagesVideo/tvDetail?articleType=1&id=6414658595168719922&publishType=2"
+    },
+    {
+      "name": "儋州综合",
+      "url": "https://web.guangdianyun.tv/tv/1330?uin=1669"
+    }
+  ]
+}

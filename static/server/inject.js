@@ -1,8 +1,12 @@
 (function () {
     'use strict';
 
-    const MENU_CHECK_INTERVAL = 2000;// 菜单检查间隔时间
-    const RETRY_DELAY = 1000; // 重试延迟时间
+    const VIDEO_POLL_INTERVAL = 500;// 视频状态轮询间隔
+    const MENU_CHECK_INTERVAL = 1000;// 菜单检查间隔时间
+    const COMMAND_PUSH_DELAY = 120;// 命令执行后首次回推延迟
+    const COMMAND_PUSH_SETTLE = 600;// 命令生效后补充回推延迟
+    const RETRY_DELAY_MIN = 300;// 流水线重试最短延迟
+    const RETRY_DELAY_MAX = 1000;// 流水线重试最长延迟
 
     let currentVideo = null;// 当前播放的视频元素
     let currentRule = null;// 当前匹配的规则元素
@@ -29,10 +33,14 @@
         match: () => true,
         preprocess: () => true,
         findVideo: () => {
-            return document.querySelector('video') ||
+            let video = document.querySelector('video') ||
                 document.querySelector('._video_player') ||
-                document.querySelector('.vjs-tech') ||
-                document.getElementsByTagName('video')[0];
+                document.querySelector('.vjs-tech');
+            if (!video) {
+                let vs = document.getElementsByTagName('video');
+                if (vs.length == 1) video = vs[0];
+            }
+            return video;
         },
         playFullscreen: () => {
             const video = currentVideo;
@@ -71,62 +79,57 @@
                 videoHeight: video.videoHeight
             };
         },
-        getEpisodeList: () => {
-            const episodes = [];
-            document.querySelectorAll('[id^="xxj-"]').forEach(el => {
-                episodes.push({
-                    id: el.id,
-                    title: el.textContent.trim(),
-                    url: el.closest('a')?.href || ''
-                });
-            });
-            if (episodes.length > 0) return episodes;
-            document.querySelectorAll('.vjs-playlist-item, .episode-item, [class*="episode"], [class*="xj"]').forEach(el => {
-                episodes.push({
-                    id: el.id || '',
-                    title: el.textContent.trim(),
-                    url: el.closest('a')?.href || ''
-                });
-            });
-            return episodes;
-        },
+        getEpisodeList: () => [],
         getQualityList: () => {
             const qualities = [];
-            document.querySelectorAll('[id^="xhz-"]').forEach(el => {
+            const push = (el, name) => {
+                const text = (name === undefined ? el.textContent : name).trim().replace(/\s+/g, ' ');
+                if (!text) return;
                 qualities.push({
-                    id: el.id,
-                    name: el.textContent.trim(),
-                    active: el.classList.contains('active') || el.classList.contains('vjs-selected')
+                    id: ensureElementId(el, 'tv-q-'),
+                    name: text,
+                    active: isSelectedElement(el)
                 });
-            });
+            };
+
+            document.querySelectorAll('[id^="xhz-"]').forEach(el => push(el));
             if (qualities.length > 0) return qualities;
-            document.querySelectorAll('.vjs-playback-quality .vjs-menu-item').forEach(el => {
-                qualities.push({
-                    id: el.id || '',
-                    name: el.textContent.trim(),
-                    active: el.classList.contains('vjs-selected')
-                });
-            });
+
+            document.querySelectorAll('.vjs-playback-quality .vjs-menu-item, .bpx-player-ctrl-quality-menu-item, .quality-item').forEach(el => push(el));
+            if (qualities.length > 0) return qualities;
+
+            collectMenuItems(QUALITY_TEXT, 12, 2).forEach(el => push(el));
             return qualities;
         },
         getRateList: () => {
             const rates = [];
-            document.querySelectorAll('[id^="xrate-"]').forEach(el => {
+            const push = (el, name) => {
+                const text = (name === undefined ? el.textContent : name).trim().replace(/\s+/g, ' ');
+                if (!text) return;
                 rates.push({
-                    id: el.id,
-                    name: el.textContent.trim(),
-                    active: el.classList.contains('vjs-selected')
+                    id: ensureElementId(el, 'tv-rate-'),
+                    name: text,
+                    active: isSelectedElement(el)
                 });
-            });
+            };
+
+            document.querySelectorAll('[id^="xrate-"]').forEach(el => push(el));
             if (rates.length > 0) return rates;
-            document.querySelectorAll('.vjs-playback-rate .vjs-menu-item').forEach(el => {
-                rates.push({
-                    id: el.id || '',
-                    name: el.textContent.trim(),
-                    active: el.classList.contains('vjs-selected')
-                });
-            });
-            return rates;
+
+            document.querySelectorAll('.vjs-playback-rate .vjs-menu-item, .bpx-player-ctrl-playbackrate-menu-item, .rate-item').forEach(el => push(el));
+            if (rates.length > 0) return rates;
+
+            collectMenuItems(RATE_TEXT, 8, 2).forEach(el => push(el));
+            if (rates.length > 0) return rates;
+
+            const presets = [0.5, 0.75, 1, 1.25, 1.5, 2];
+            const current = currentVideo ? currentVideo.playbackRate : 1;
+            return presets.map(v => ({
+                id: '',
+                name: v + 'x',
+                rate: v,
+                active: Math.abs(v - current) < 0.01
+            }));
         },
         executeCommand: (msg) => {
             const video = currentVideo;
@@ -157,6 +160,7 @@
                 preprocess: null,
                 findVideo: null,
                 playFullscreen: null,
+                refreshFullscreen: null,
                 postprocess: null,
                 tryAutoplay: null,
                 getVideoInfo: null,
@@ -210,12 +214,50 @@
         if (video) video.classList.add('tv-video-full');
         return true;
     }
+    rule.getEpisodeList = function () {
+        const table = document.getElementById('prolist');
+        if (!table) return defaultRule.getEpisodeList();
+        const episodes = [];
+        Array.prototype.slice.call(table.querySelectorAll('td')).forEach(td => {
+            const a = td.querySelector('a');
+            const href = a ? a.getAttribute('href') : '';
+            if (!href) return;
+            const m = (td.getAttribute('title') || '').match(/第\s*([0-9]+)\s*集/);
+            if (!m) return;
+            const id = 'tv-ep-cctv-' + m[1];
+            td.id = id;
+            episodes.push({
+                id: id,
+                title: '第' + m[1] + '集',
+                url: new URL(href, location.origin).href,
+                active: td.classList.contains('cur')
+            });
+        });
+        if (episodes.length === 0) return defaultRule.getEpisodeList();
+        return episodes;
+    }
+    rule.executeCommand = function (msg) {
+        if (msg.action !== 'clickElement') return defaultRule.executeCommand(msg);
+        const el = document.getElementById(msg.elementId);
+        if (!el) return;
+        const a = el.tagName === 'A' ? el : el.querySelector('a');
+        const href = a ? a.getAttribute('href') : '';
+        if (href) {
+            window.location.href = new URL(href, location.origin).href;
+            return;
+        }
+        if (a) a.click();
+    }
     rule.postprocess = function () {
         var el = document.querySelector('.retrieve');
         if (el) el.remove();
         el = document.querySelector('.gwA18043_ind01');
         if (el) el.remove();
         el = document.querySelector('.XUQIU18897_fuceng');
+        if (el) el.remove();
+        el = document.querySelector('.header_nav');
+        if (el) el.remove();
+        el = document.querySelector('.nav_wrapper_bg');
         if (el) el.remove();
     }
 
@@ -230,23 +272,96 @@
         return true;
     }
 
+    function ensureXiguaFullscreen() {
+        document.documentElement.classList.add('tv-fs-xigua');
+        if (currentVideo && currentVideo.classList) currentVideo.classList.add('tv-video-full');
+    }
+
     // ============================
     rule = pushRule('xigua');
     rule.match = function (url) { return url.includes('ixigua.com'); }
     rule.preprocess = function () {
+        injectPlatformStyle('tv-xigua-override', `
+            html.tv-fs-xigua:not(#_):not(#_), html.tv-fs-xigua body:not(#_):not(#_) {
+                background: #000 !important;
+            }
+            html.tv-fs-xigua video:not(#_):not(#_) {
+                position: fixed !important;
+                z-index: 9999998 !important;
+                top: 0 !important;
+                left: 0 !important;
+                width: 100vw !important;
+                height: 100vh !important;
+                max-width: none !important;
+                max-height: none !important;
+                background: #000 !important;
+                transform: none !important;
+            }
+            html.tv-fs-xigua .xgplayer-container:not(#_):not(#_),
+            html.tv-fs-xigua .xgplayer:not(#_):not(#_) {
+                position: fixed !important;
+                z-index: 9999990 !important;
+                top: 0 !important;
+                left: 0 !important;
+                width: 100vw !important;
+                height: 100vh !important;
+                max-width: none !important;
+                max-height: none !important;
+                padding-top: 0 !important;
+                margin: 0 !important;
+                transform: none !important;
+                background: #000 !important;
+            }
+        `);
+        if (document.querySelector('video')) return true;
         const el = document.querySelector('.big-card-button');
-        if (!el) return false;
+        if (el) el.click();
+        return false;
+    }
+    rule.getEpisodeList = function () {
+        const items = Array.prototype.slice.call(document.querySelectorAll('a.episode-items-tv'));
+        if (items.length === 0) return defaultRule.getEpisodeList();
+        const episodes = [];
+        const seen = new Set();
+        items.forEach(el => {
+            const n = el.textContent.trim();
+            if (!/^[0-9]+$/.test(n)) return;
+            const href = el.getAttribute('href');
+            if (!href || seen.has(n)) return;
+            seen.add(n);
+            el.id = 'tv-ep-xigua-' + n;
+            episodes.push({
+                id: el.id,
+                title: '第' + n + '集',
+                url: new URL(href, location.origin).href,
+                active: /(^|\s)active(\s|$)/.test(el.className)
+            });
+        });
+        return episodes;
+    }
+    rule.executeCommand = function (msg) {
+        if (msg.action !== 'clickElement') return defaultRule.executeCommand(msg);
+        const el = document.getElementById(msg.elementId);
+        if (!el) return;
+        const href = el.getAttribute('href');
+        if (href) {
+            window.location.href = new URL(href, location.origin).href;
+            return;
+        }
         el.click();
-        return true;
     }
     rule.playFullscreen = function () {
         var video = currentVideo;
         if (!video) return false;
-        video.classList.add('tv-video-full');
+        ensureXiguaFullscreen();
         setTimeout(() => {
             video.play();
         }, 1000);
         return true;
+    }
+    rule.refreshFullscreen = function () {
+        if (!currentVideo) return;
+        ensureXiguaFullscreen();
     }
 
     // ============================
@@ -285,29 +400,124 @@
     rule.findVideo = function () {
         return document.querySelector('.inner-video');
     }
+    rule.preprocess = function () {
+        injectPlatformStyle('tv-iqiyi-override', `
+            html.iq-fs:not(#_):not(#_), html.iq-fs body:not(#_):not(#_) {
+                background: #000 !important;
+            }
+            html.iq-fs .tv-iq-full:not(#_):not(#_) {
+                position: fixed !important;
+                z-index: 9999990 !important;
+                top: 0 !important;
+                left: 0 !important;
+                width: 100vw !important;
+                height: 100vh !important;
+                max-width: none !important;
+                max-height: none !important;
+                margin: 0 !important;
+                transform: none !important;
+                overflow: visible !important;
+                background: #000 !important;
+            }
+            html.iq-fs video.inner-video:not(#_):not(#_) {
+                position: fixed !important;
+                z-index: 9999999 !important;
+                top: 0 !important;
+                left: 0 !important;
+                width: 100vw !important;
+                height: 100vh !important;
+                max-width: none !important;
+                max-height: none !important;
+                transform: none !important;
+                background: #000 !important;
+                object-fit: contain !important;
+            }
+        `);
+        return true;
+    }
+    function ensureIqiyiFullscreen() {
+        const video = document.querySelector('.inner-video');
+        if (video && video !== currentVideo) currentVideo = video;
+        if (!currentVideo) return;
+        document.documentElement.classList.add('iq-fs');
+        currentVideo.classList.add('tv-video-full');
+        let p = currentVideo.parentElement;
+        while (p && p !== document.body) {
+            if (p.classList && (p.classList.contains('iqp-player') || p.classList.contains('iqp-player-videolayer'))) {
+                p.classList.add('tv-iq-full');
+            }
+            p = p.parentElement;
+        }
+    }
     rule.playFullscreen = function () {
-        const el = document.querySelector('.playerButtons_fullScreenBtn__R0GRr');
-        if (el) {
-            el.click();
-            return true;
-        }
-        if (currentVideo.requestFullscreen) {
-            setTimeout(() => {
-                currentVideo.requestFullscreen();
-            }, 2000);
-            return true;
-        }
-        return false;
+        if (!currentVideo) return false;
+        ensureIqiyiFullscreen();
+        return true;
+    }
+    rule.refreshFullscreen = function () {
+        ensureIqiyiFullscreen();
     }
     rule.postprocess = function () {
-        let obj = rule;
+        const AD_SPEED = 16;
+        let adActive = false;
+        let savedRate = 1;
         setInterval(() => {
-            const skip = document.querySelector('.cd-time');
-            if (skip) {
-                skip.click();
-                obj.playFullscreen();
+            const video = currentVideo;
+            if (!video) return;
+            const box = document.querySelector('.adUIBox');
+            const cd = box ? box.querySelector('.cd-time') : null;
+            const text = cd ? cd.textContent.trim() : '';
+            if (text.indexOf('跳过') >= 0 && text.indexOf('后可跳过') < 0) cd.click();
+            const timed = text !== '' && text.indexOf('跳过') < 0;
+            if (timed) {
+                if (!adActive) {
+                    adActive = true;
+                    if (video.playbackRate !== AD_SPEED) savedRate = video.playbackRate || 1;
+                }
+                if (video.playbackRate !== AD_SPEED) video.playbackRate = AD_SPEED;
+            } else if (adActive) {
+                adActive = false;
+                video.playbackRate = savedRate;
             }
-        }, 2000);
+        }, 200);
+    }
+    rule.getEpisodeList = function () {
+        const more = document.querySelector('[class*="episodes_checkMoreBtn"]');
+        const items = () => Array.prototype.slice.call(document.querySelectorAll('[class*="episodesNew_item"]'));
+        const total = more ? Number((more.textContent.match(/[0-9]+/) || [0])[0]) : 0;
+        if (more && total > 0 && items().length < total) more.click();
+
+        const episodes = [];
+        const seen = new Set();
+        items().forEach(el => {
+            if (!el.offsetParent) return;
+            const m = (el.getAttribute('data-ai-entity') || '').match(/第\s*([0-9]+)\s*集/);
+            if (!m) return;
+            const title = '第' + m[1] + '集';
+            if (seen.has(title)) return;
+            seen.add(title);
+            el.id = 'tv-ep-iqiyi-' + m[1];
+            episodes.push({
+                id: el.id,
+                title: title,
+                url: '',
+                active: /episodes_playingItem/.test(el.className)
+            });
+        });
+        if (episodes.length > 0) return episodes;
+        return defaultRule.getEpisodeList();
+    }
+    rule.executeCommand = function (msg) {
+        if (msg.action !== 'clickElement') return defaultRule.executeCommand(msg);
+        let el = document.getElementById(msg.elementId);
+        if (!el) {
+            const m = /^tv-ep-iqiyi-([0-9]+)$/.exec(msg.elementId || '');
+            if (m) {
+                el = Array.prototype.slice.call(document.querySelectorAll('[class*="episodesNew_item"]'))
+                    .find(item => (item.getAttribute('data-ai-entity') || '').replace(/\s+/g, '') === '第' + m[1] + '集');
+            }
+        }
+        if (el) el.click();
     }
 
     // ============================
@@ -501,6 +711,58 @@
     // ============================
     rule = pushRule('bili');
     rule.match = function (url) { return url.includes('bilibili.com/bangumi'); }
+    let biliEpisodes = null;
+    let biliSeasonId = '';
+    let biliLoading = false;
+    let biliQuery = '';
+    rule.preprocess = function () {
+        const path = biliParsePath();
+        if (path) biliLoadSeason(path.type === 'ep' ? 'ep_id=' + path.id : 'season_id=' + path.id);
+        return true;
+    }
+    rule.getEpisodeList = function () {
+        const path = biliParsePath();
+        if (!path) return defaultRule.getEpisodeList();
+        const needLoad = !biliEpisodes ||
+            (path.type === 'ep' && !biliEpisodes.some(e => e.epId === path.id)) ||
+            (path.type === 'ss' && biliSeasonId !== path.id);
+        if (needLoad) {
+            biliLoadSeason(path.type === 'ep' ? 'ep_id=' + path.id : 'season_id=' + path.id);
+            const domList = biliDomList();
+            return domList.length > 0 ? domList : defaultRule.getEpisodeList();
+        }
+        return biliHostList();
+    }
+    rule.executeCommand = function (msg) {
+        if (msg.action !== 'clickElement') return defaultRule.executeCommand(msg);
+        const id = msg.elementId || '';
+        const epMatch = /^tv-ep-bili-([0-9]+)$/.exec(id);
+        if (epMatch) {
+            const ep = biliEpisodes && biliEpisodes.find(e => e.epId === epMatch[1]);
+            const btn = ep && ep.num ? biliFindRow(ep.num) : null;
+            if (btn) {
+                btn.click();
+                return;
+            }
+            window.location.href = 'https://www.bilibili.com/bangumi/play/ep' + epMatch[1];
+            return;
+        }
+        const rowMatch = /^tv-ep-bili-row-([0-9]+)$/.exec(id);
+        if (rowMatch) {
+            const btn = biliFindRow(rowMatch[1]);
+            if (btn) {
+                btn.click();
+                return;
+            }
+            const link = biliFindNumberLink(rowMatch[1]);
+            if (link) {
+                window.location.href = link.href;
+                return;
+            }
+        }
+        const el = document.getElementById(id);
+        if (el) el.click();
+    }
     rule.playFullscreen = function () {
         const el = document.querySelector('#bilibili-player-wrap');
         if (el) {
@@ -536,6 +798,161 @@
         }
     }
 
+    function biliParsePath() {
+        const m = /\/bangumi\/play\/(ep|ss)([0-9]+)/.exec(location.pathname);
+        if (!m) return null;
+        return { type: m[1], id: m[2] };
+    }
+
+    function biliLoadSeason(query) {
+        if (biliLoading || biliQuery === query) return;
+        biliQuery = query;
+        biliLoading = true;
+        fetch('https://api.bilibili.com/pgc/view/web/season?' + query, { credentials: 'include' })
+            .then(r => r.json())
+            .then(j => {
+                const res = j && j.result;
+                if (!res || !Array.isArray(res.episodes)) return;
+                biliSeasonId = String(res.season_id || '');
+                biliEpisodes = res.episodes.filter(e => !e.is_view_hide).map(e => {
+                    const num = /^[0-9]+$/.test(String(e.title || '').trim()) ? String(e.title).trim() : '';
+                    const long = String(e.long_title || '').trim();
+                    return {
+                        epId: String(e.ep_id || e.id),
+                        num: num,
+                        title: num ? '第' + num + '集' + (long ? ' ' + long : '') : (long || String(e.title || ''))
+                    };
+                });
+            })
+            .catch(() => { biliQuery = ''; })
+            .then(() => { biliLoading = false; });
+    }
+
+    function biliHostList() {
+        const path = biliParsePath();
+        const urlEp = path && path.type === 'ep' ? path.id : '';
+        let activeNum = '';
+        if (!urlEp) {
+            const row = document.querySelector('[class*="episodeRowActive"]');
+            const m = /第\s*([0-9]+)\s*集/.exec(row ? (row.getAttribute('title') || row.textContent || '') : '');
+            if (m) activeNum = m[1];
+        }
+        return biliEpisodes.map(e => ({
+            id: 'tv-ep-bili-' + e.epId,
+            title: e.title,
+            url: 'https://www.bilibili.com/bangumi/play/ep' + e.epId,
+            active: urlEp ? e.epId === urlEp : (activeNum !== '' && e.num === activeNum)
+        }));
+    }
+
+    function biliRows() {
+        return Array.prototype.slice.call(document.querySelectorAll('button[class*="episodeRow__"]'));
+    }
+
+    function biliFindRow(num) {
+        const re = new RegExp('第\\s*' + num + '\\s*集');
+        const rows = biliRows();
+        for (let i = 0; i < rows.length; i++) {
+            if (re.test(rows[i].getAttribute('title') || rows[i].textContent || '')) return rows[i];
+        }
+        return null;
+    }
+
+    function biliFindNumberLink(num) {
+        const links = Array.prototype.slice.call(document.querySelectorAll('a[class*="EpisodeVirtualList_numberItem"]'));
+        for (let i = 0; i < links.length; i++) {
+            if (links[i].textContent.trim() === num) return links[i];
+        }
+        return null;
+    }
+
+    function biliDomList() {
+        const episodes = [];
+        const seen = new Set();
+        biliRows().forEach(el => {
+            const text = (el.getAttribute('title') || el.textContent || '').trim().replace(/\s+/g, ' ');
+            const m = /第\s*([0-9]+)\s*集/.exec(text);
+            if (!m || seen.has(m[1])) return;
+            seen.add(m[1]);
+            el.id = 'tv-ep-bili-row-' + m[1];
+            episodes.push({
+                id: el.id,
+                title: text,
+                url: '',
+                active: /episodeRowActive/.test(el.className)
+            });
+        });
+        return episodes;
+    }
+
+
+    const QUALITY_TEXT = /^(4K|2K|1080[PI]|720P|540P|480P|360P|HDR|杜比|原画|蓝光|超清|高清|标清|流畅|自动|智能)/i;
+    const RATE_TEXT = /^(0\.25|0\.5|0\.75|1\.0|1\.25|1\.5|1\.75|2\.0|3\.0)(x|X|倍速)?$|^(1|2|3)(x|X|倍速)$|^倍速/;
+
+    let elementIdSeq = 0;
+
+    function ensureElementId(el, prefix) {
+        if (!el.id) el.id = prefix + (elementIdSeq++);
+        return el.id;
+    }
+
+    function isSelectedElement(el) {
+        return el.classList.contains('active') ||
+            el.classList.contains('is-active') ||
+            el.classList.contains('selected') ||
+            el.classList.contains('current') ||
+            el.classList.contains('vjs-selected') ||
+            el.classList.contains('bpx-state-active') ||
+            el.getAttribute('aria-selected') === 'true' ||
+            el.getAttribute('aria-checked') === 'true';
+    }
+
+    function pickMenuContainer(items, minCount) {
+        if (items.length < minCount) return null;
+        const counts = new Map();
+        items.forEach(el => {
+            let node = el.parentElement;
+            for (let d = 0; d < 6 && node; d++) {
+                counts.set(node, (counts.get(node) || 0) + 1);
+                node = node.parentElement;
+            }
+        });
+        const broad = new Set();
+        counts.forEach((c, node) => {
+            if (c < minCount) return;
+            let p = node.parentElement;
+            while (p) {
+                broad.add(p);
+                p = p.parentElement;
+            }
+        });
+        let container = null;
+        let best = 0;
+        counts.forEach((c, node) => {
+            if (c < minCount || broad.has(node)) return;
+            if (c > best) {
+                best = c;
+                container = node;
+            }
+        });
+        return container;
+    }
+
+    function collectMenuItems(regex, maxLen, minCount) {
+        const items = [];
+        const seenText = new Set();
+        document.querySelectorAll('a, div, li, span, button').forEach(el => {
+            const t = (el.textContent || '').trim().replace(/\s+/g, ' ');
+            if (!t || t.length > maxLen) return;
+            if (!regex.test(t)) return;
+            if (seenText.has(t)) return;
+            seenText.add(t);
+            items.push(el);
+        });
+        const container = pickMenuContainer(items, minCount);
+        if (!container) return [];
+        return items.filter(el => container.contains(el));
+    }
 
     function getQueryParams() {
         const params = new URLSearchParams(window.location.search);
@@ -690,6 +1107,15 @@
         target.appendChild(css);
     }
 
+    function injectPlatformStyle(id, cssText) {
+        if (document.getElementById(id)) return;
+        const css = document.createElement('style');
+        css.id = id;
+        css.textContent = cssText;
+        const target = document.head || document.documentElement;
+        target.appendChild(css);
+    }
+
     function hideByClass(selectors) {
         selectors.forEach(s => {
             document.querySelectorAll(s).forEach(el => {
@@ -727,6 +1153,7 @@
             }
         ];
         for (const step of steps) {
+            let attempt = 0;
             while (true) {
                 try {
                     const result = await step.fn();
@@ -737,26 +1164,52 @@
                 } catch (e) {
                     console.log('[tv] pipeline:', step.name, 'error:', e.message);
                 }
+                attempt++;
+                const delay = attempt <= 3 ? RETRY_DELAY_MIN : (attempt <= 8 ? 500 : RETRY_DELAY_MAX);
                 console.debug('[tv] pipeline:', step.name, 'retry', window.location.href);
-                await new Promise(r => setTimeout(r, RETRY_DELAY));
+                await new Promise(r => setTimeout(r, delay));
             }
         }
         getRuleMethod('tryAutoplay')();
         startMonitoring();
     }
 
-    function startMonitoring() {
-        setInterval(() => {
-            if (!currentVideo) return;
-            tryUnmute(currentVideo);
-            sendToHost('videoInfo', getRuleMethod('getVideoInfo')());
-        }, 1000);
+    let lastMenuSignature = '';
 
-        setInterval(() => {
-            sendToHost('episodes', getRuleMethod('getEpisodeList')());
-            sendToHost('qualities', getRuleMethod('getQualityList')());
-            sendToHost('rates', getRuleMethod('getRateList')());
-        }, MENU_CHECK_INTERVAL);
+    function pushVideoInfo() {
+        if (!currentVideo) return;
+        const refreshFullscreen = getRuleMethod('refreshFullscreen');
+        if (refreshFullscreen) refreshFullscreen();
+        tryUnmute(currentVideo);
+        sendToHost('videoInfo', getRuleMethod('getVideoInfo')());
+    }
+
+    function pushMenus(force) {
+        const episodes = getRuleMethod('getEpisodeList')();
+        const qualities = getRuleMethod('getQualityList')();
+        const rates = getRuleMethod('getRateList')();
+        const signature = JSON.stringify([episodes, qualities, rates]);
+        if (!force && signature === lastMenuSignature) return;
+        lastMenuSignature = signature;
+        sendToHost('episodes', episodes);
+        sendToHost('qualities', qualities);
+        sendToHost('rates', rates);
+    }
+
+    function scheduleStatePush() {
+        pushVideoInfo();
+        setTimeout(() => pushMenus(true), COMMAND_PUSH_DELAY);
+        setTimeout(() => {
+            pushMenus(true);
+            pushVideoInfo();
+        }, COMMAND_PUSH_SETTLE);
+    }
+
+    function startMonitoring() {
+        pushVideoInfo();
+        pushMenus(true);
+        setInterval(pushVideoInfo, VIDEO_POLL_INTERVAL);
+        setInterval(() => pushMenus(), MENU_CHECK_INTERVAL);
     }
 
     function init() {
@@ -801,6 +1254,7 @@
                 const msg = JSON.parse(e.data);
                 if (msg.type === 'command') {
                     getRuleMethod('executeCommand')(msg);
+                    scheduleStatePush();
                 }
             } catch { }
         });
@@ -816,6 +1270,7 @@
                 case 'navigate': msg.url = args[0]; break;
             }
             getRuleMethod('executeCommand')(msg);
+            scheduleStatePush();
         };
 
         currentRule = defaultRule;

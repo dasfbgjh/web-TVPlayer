@@ -1,0 +1,98 @@
+{
+  "tag": "hntv",
+  "name": "湖南",
+  "channels": [
+    {
+      "name": "湖南经视",
+      "url": "https://www.mgtv.com/live/?tag=湖南经视"
+    },
+    {
+      "name": "湖南娱乐",
+      "url": "https://www.mgtv.com/live/?tag=湖南娱乐"
+    },
+    {
+      "name": "湖南电影",
+      "url": "https://www.mgtv.com/live/?tag=湖南电影"
+    },
+    {
+      "name": "湖南都市",
+      "url": "https://www.mgtv.com/live/?tag=湖南都市"
+    },
+    {
+      "name": "湖南电视剧",
+      "url": "https://www.mgtv.com/live/?tag=湖南电视剧"
+    },
+    {
+      "name": "金鹰纪实",
+      "url": "https://www.mgtv.com/live/?tag=金鹰纪实"
+    },
+    {
+      "name": "湖南爱晚",
+      "url": "https://www.mgtv.com/live/?tag=湖南爱晚"
+    },
+    {
+      "name": "国际频道",
+      "url": "https://www.mgtv.com/live/?tag=国际频道"
+    },
+    {
+      "name": "先锋乒羽",
+      "url": "https://www.mgtv.com/live/?tag=先锋乒羽"
+    },
+    {
+      "name": "茶频道",
+      "url": "https://www.mgtv.com/live/?tag=茶频道"
+    },
+    {
+      "name": "快乐垂钓",
+      "url": "https://www.mgtv.com/live/?tag=快乐垂钓"
+    },
+    {
+      "name": "长沙新闻综合",
+      "url": "https://www.mgtv.com/live/?tag=长沙新闻综合"
+    },
+    {
+      "name": "长沙政法",
+      "url": "https://www.mgtv.com/live/?tag=长沙政法"
+    },
+    {
+      "name": "湘西新闻综合",
+      "url": "https://web.guangdianyun.tv/tv/2581?uin=3815&aid=17hnxxz&pt=2&fxbs=1"
+    },
+    {
+      "name": "湘西文化旅游",
+      "url": "https://web.guangdianyun.tv/tv/2582?uin=3815&aid=17hnxxz&pt=2&fxbs=1"
+    },
+    {
+      "name": "长沙新闻综合",
+      "url": "https://web.guangdianyun.tv/tv/346?uin=1648&userSource=weixin"
+    },
+    {
+      "name": "长沙文旅",
+      "url": "https://web.guangdianyun.tv/tv/3830?uin=1648&userSource=weixin"
+    },
+    {
+      "name": "长沙移动电视",
+      "url": "https://web.guangdianyun.tv/tv/356?uin=1648&userSource=weixin"
+    },
+    {
+      "name": "邵阳新闻综合",
+      "url": "http://www.sytv.net.cn/folder2188/folder2190"
+    },
+    {
+      "name": "岳阳新闻综合",
+      "url": "https://web.guangdianyun.tv/tv/1699?uin=2193"
+    },
+    {
+      "name": "岳阳文旅都市",
+      "url": "https://web.guangdianyun.tv/tv/1701?uin=2193"
+    },
+    {
+      "name": "娄底综合",
+      "url": "http://www.ldntv.cn/folder51/folder154/folder171"
+    },
+    {
+      "name": "郴州综合",
+      "url": "https://www.ngcz.tv/folder83/folder86"
+    }
+  ]
+}

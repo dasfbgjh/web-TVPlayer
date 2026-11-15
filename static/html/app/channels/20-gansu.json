@@ -1,0 +1,66 @@
+{
+  "tag": "gansu",
+  "name": "甘肃",
+  "channels": [
+    {
+      "name": "甘肃卫视",
+      "url": "https://hls.gstv.com.cn/skt649/nd6ycc.m3u8"
+    },
+    {
+      "name": "甘肃文化影视",
+      "url": "https://hls.gstv.com.cn/skt649/z6znm4.m3u8"
+    },
+    {
+      "name": "甘肃公共应急",
+      "url": "https://hls.gstv.com.cn/skt649/j8x8ga.m3u8"
+    },
+    {
+      "name": "甘肃少儿频道",
+      "url": "https://hls.gstv.com.cn/skt649/ys1xzs.m3u8"
+    },
+    {
+      "name": "甘肃科教频道",
+      "url": "https://hls.gstv.com.cn/skt649/e2a4gl.m3u8"
+    },
+    {
+      "name": "甘肃移动电视",
+      "url": "https://hls.gstv.com.cn/skt649/w07at3.m3u8"
+    },
+    {
+      "name": "兰州新闻综合",
+      "url": "https://lanzhoubcnew.zainanjing365.com/share/live/detailTv?resourceId=12&appscheme=gdmm-ailanzhou"
+    },
+    {
+      "name": "兰州文旅",
+      "url": "https://lanzhoubcnew.zainanjing365.com/share/live/detailTv?resourceId=14&appscheme=gdmm-ailanzhou"
+    },
+    {
+      "name": "陇南综合",
+      "url": "https://play.kankanlive.com/live/1709171819929902.m3u8"
+    },
+    {
+      "name": "陇南公共",
+      "url": "https://play.kankanlive.com/live/1709171893138901.m3u8"
+    },
+    {
+      "name": "白银综合",
+      "url": "https://play.kankanlive.com/live/1720408089419110.m3u8"
+    },
+    {
+      "name": "白银文化教育",
+      "url": "https://play.kankanlive.com/live/1720408280309109.m3u8"
+    },
+    {
+      "name": "定西综合",
+      "url": "http://play.kankanlive.com/live/1745232061100288.m3u8"
+    },
+    {
+      "name": "定西文旅生活",
+      "url": "http://play.kankanlive.com/live/1745232082475287.m3u8"
+    },
+    {
+      "name": "平凉新闻综合",
+      "url": "https://play.kankanlive.com/live/1694661314645984.m3u8"
+    }
+  ]
+}

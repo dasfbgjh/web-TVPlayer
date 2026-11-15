@@ -1,0 +1,82 @@
+{
+  "tag": "cctv-live",
+  "name": "央视直播",
+  "channels": [
+    {
+      "name": "CCTV-13 新闻",
+      "url": "https://tv.cctv.com/live/cctv13/"
+    },
+    {
+      "name": "CCTV-1 综合",
+      "url": "https://tv.cctv.com/live/cctv1/"
+    },
+    {
+      "name": "CCTV-2 财经",
+      "url": "https://tv.cctv.com/live/cctv2/"
+    },
+    {
+      "name": "CCTV-3 综艺",
+      "url": "https://tv.cctv.com/live/cctv3/"
+    },
+    {
+      "name": "CCTV-4 中文国际",
+      "url": "https://tv.cctv.com/live/cctv4"
+    },
+    {
+      "name": "CCTV-5 体育",
+      "url": "https://tv.cctv.com/live/cctv5/"
+    },
+    {
+      "name": "CCTV-5+ 体育赛事",
+      "url": "https://tv.cctv.com/live/cctv5plus/"
+    },
+    {
+      "name": "CCTV-6 电影",
+      "url": "https://tv.cctv.com/live/cctv6/"
+    },
+    {
+      "name": "CCTV-7 国防军事",
+      "url": "https://tv.cctv.com/live/cctv7/"
+    },
+    {
+      "name": "CCTV-8 电视剧",
+      "url": "https://tv.cctv.com/live/cctv8/"
+    },
+    {
+      "name": "CCTV-9 纪录",
+      "url": "https://tv.cctv.com/live/cctvjilu/"
+    },
+    {
+      "name": "CCTV-10 科教",
+      "url": "https://tv.cctv.com/live/cctv10/"
+    },
+    {
+      "name": "CCTV-11 戏曲",
+      "url": "https://tv.cctv.com/live/cctv11/"
+    },
+    {
+      "name": "CCTV-12 社会与法",
+      "url": "https://tv.cctv.com/live/cctv12/"
+    },
+    {
+      "name": "CCTV-15 音乐",
+      "url": "https://tv.cctv.com/live/cctv15/"
+    },
+    {
+      "name": "CCTV-16 奥林匹克",
+      "url": "https://tv.cctv.com/live/cctv16/"
+    },
+    {
+      "name": "CCTV-17 农业农村",
+      "url": "https://tv.cctv.com/live/cctv17/"
+    },
+    {
+      "name": "1905电影",
+      "url": "https://m.1905.com/m/xl/live/"
+    },
+    {
+      "name": "1905国际电影",
+      "url": "https://www.1905.com/1905tv/live/"
+    }
+  ]
+}

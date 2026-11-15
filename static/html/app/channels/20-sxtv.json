@@ -1,0 +1,94 @@
+{
+  "tag": "sxtv",
+  "name": "山西",
+  "channels": [
+    {
+      "name": "山西卫视",
+      "url": "https://apphhplushttps.sxrtv.com//television/live_wap_650.html"
+    },
+    {
+      "name": "黄河",
+      "url": "https://apphhplushttps.sxrtv.com//television/live_wap_651.html"
+    },
+    {
+      "name": "山西经济与科技",
+      "url": "https://apphhplushttps.sxrtv.com//television/live_wap_653.html"
+    },
+    {
+      "name": "山西影视",
+      "url": "https://apphhplushttps.sxrtv.com//television/live_wap_654.html"
+    },
+    {
+      "name": "山西社会与法治",
+      "url": "https://apphhplushttps.sxrtv.com//television/live_wap_655.html"
+    },
+    {
+      "name": "山西文体生活",
+      "url": "https://apphhplushttps.sxrtv.com//television/live_wap_656.html"
+    },
+    {
+      "name": "太原新闻综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811850.html"
+    },
+    {
+      "name": "大同新闻综合",
+      "url": "http://share.dtradio.com.cn/?_hgOutLink=live/livedetail&channel_id=16"
+    },
+    {
+      "name": "大同公共",
+      "url": "http://share.dtradio.com.cn/?_hgOutLink=live/livedetail&channel_id=8"
+    },
+    {
+      "name": "大同生活",
+      "url": "http://share.dtradio.com.cn/?_hgOutLink=live/livedetail&channel_id=9"
+    },
+    {
+      "name": "朔州新闻综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811845.html"
+    },
+    {
+      "name": "忻州综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811842.html"
+    },
+    {
+      "name": "阳泉新闻综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811848.html"
+    },
+    {
+      "name": "阳泉科教",
+      "url": "http://share.yqrtv.com/?_hgOutLink=live/livedetail&channel_id=11"
+    },
+    {
+      "name": "吕梁新闻综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811840.html"
+    },
+    {
+      "name": "吕梁影视生活",
+      "url": "https://web.guangdianyun.tv/tv/2653?uin=2268"
+    },
+    {
+      "name": "晋中综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811844.html"
+    },
+    {
+      "name": "晋中公共",
+      "url": "https://app.jztvnews.cn//television/live_wap_12442.html"
+    },
+    {
+      "name": "长治新闻综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811847.html"
+    },
+    {
+      "name": "晋城新闻综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811846.html"
+    },
+    {
+      "name": "临汾综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811841.html"
+    },
+    {
+      "name": "运城综合",
+      "url": "https://apphhplushttps.sxrtv.com//a/b/a/live_wap_811843.html"
+    }
+  ]
+}

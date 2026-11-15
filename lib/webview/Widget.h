@@ -118,6 +118,12 @@ public:
     static bool changeZOrder( Widget *bottom, Widget *top );
 
     /**
+     * @brief 激活窗口置于前台
+     *
+     */
+    void toForeground();
+
+    /**
      * @brief 设置鼠标穿透
      * @param enable true=鼠标事件透传到下层窗口，false=正常接收
      */

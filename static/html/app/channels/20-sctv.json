@@ -1,0 +1,158 @@
+{
+  "tag": "sctv",
+  "name": "四川",
+  "channels": [
+    {
+      "name": "四川卫视",
+      "url": "js/tv/sctv/live.html?tag=1"
+    },
+    {
+      "name": "四川新闻",
+      "url": "js/tv/sctv/live.html?tag=2"
+    },
+    {
+      "name": "四川经济",
+      "url": "js/tv/sctv/live.html?tag=3"
+    },
+    {
+      "name": "四川文化旅游",
+      "url": "js/tv/sctv/live.html?tag=4"
+    },
+    {
+      "name": "四川影视文艺",
+      "url": "js/tv/sctv/live.html?tag=5"
+    },
+    {
+      "name": "四川妇女儿童",
+      "url": "js/tv/sctv/live.html?tag=6"
+    },
+    {
+      "name": "四川乡村",
+      "url": "js/tv/sctv/live.html?tag=8"
+    },
+    {
+      "name": "四川康巴卫视",
+      "url": "js/tv/sctv/live.html?tag=9"
+    },
+    {
+      "name": "重庆新闻综合",
+      "url": "https://www.cbg.cn/web/list/4918/1.html?5DEFC70C1A4AOD5173881C62BD4ACAD0"
+    },
+    {
+      "name": "南江综合",
+      "url": "https://web.guangdianyun.tv/tv/?id=1670&uin=1822"
+    },
+    {
+      "name": "泸县综合",
+      "url": "https://web.guangdianyun.tv/tv/?id=1645&uin=2392"
+    },
+    {
+      "name": "绵竹综合",
+      "url": "https://web.guangdianyun.tv/tv/?id=1933&uin=3277"
+    },
+    {
+      "name": "射洪综合",
+      "url": "https://web.guangdianyun.tv/tv/?id=391&uin=1743"
+    },
+    {
+      "name": "成都新闻综合",
+      "url": "https://www.cditv.cn/show/4845-563.html?utaot=1&ujs=JCQoIi5oZWFkZXIiKS5yZW1vdmUoKQ=="
+    },
+    {
+      "name": "成都经济资讯",
+      "url": "https://www.cditv.cn/show/4845-562.html?utaot=1&ujs=JCQoIi5oZWFkZXIiKS5yZW1vdmUoKQ=="
+    },
+    {
+      "name": "成都都市生活",
+      "url": "https://www.cditv.cn/show/4845-561.html?utaot=1&ujs=JCQoIi5oZWFkZXIiKS5yZW1vdmUoKQ=="
+    },
+    {
+      "name": "成都影视文艺",
+      "url": "https://www.cditv.cn/show/4845-560.html?utaot=1&ujs=JCQoIi5oZWFkZXIiKS5yZW1vdmUoKQ=="
+    },
+    {
+      "name": "成都公共",
+      "url": "https://www.cditv.cn/show/4845-559.html?utaot=1&ujs=JCQoIi5oZWFkZXIiKS5yZW1vdmUoKQ=="
+    },
+    {
+      "name": "成都少儿",
+      "url": "https://www.cditv.cn/show/4845-558.html?utaot=1&ujs=JCQoIi5oZWFkZXIiKS5yZW1vdmUoKQ=="
+    },
+    {
+      "name": "成都蓉城先锋",
+      "url": "https://www.cditv.cn/show/4845-592.html?utaot=1&ujs=JCQoIi5oZWFkZXIiKS5yZW1vdmUoKQ=="
+    },
+    {
+      "name": "内江综合",
+      "url": "http://www.scnj.tv/plus/live/live.php?id=15948060915449&flag=1"
+    },
+    {
+      "name": "达州新闻综合",
+      "url": "https://m3u8channel.dzrm.cn/nmip-media/channellive/channel104234/playlist.m3u8"
+    },
+    {
+      "name": "达州文化生活",
+      "url": "https://m3u8channel.dzrm.cn/nmip-media/channellive/channel104727/playlist.m3u8"
+    },
+    {
+      "name": "达州通川",
+      "url": "https://m3u8channel.dzrm.cn/nmip-media/channellive/channel105011/playlist.m3u8"
+    },
+    {
+      "name": "泸州新闻综合",
+      "url": "https://www.luzhoubs.com/lztv1/index.html"
+    },
+    {
+      "name": "泸州科教生活",
+      "url": "https://www.luzhoubs.com/lztv3/index.html"
+    },
+    {
+      "name": "攀枝花新闻综合",
+      "url": "https://h5.pzhkai.com/front-cloudlive-manage-h5/index.html?id=536937329516896257&company_id=1051"
+    },
+    {
+      "name": "遂宁综合",
+      "url": "https://www.snxw.com/suinMini/site/6642bf8360b26293fe689f04/6642d21860b26293fe689f4c"
+    },
+    {
+      "name": "遂宁文化生活",
+      "url": "https://szyplaytv.snxw.com/live/gggy/playlist.m3u8"
+    },
+    {
+      "name": "广元综合",
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel100999/playlist.m3u8"
+    },
+    {
+      "name": "广元文化生活",
+      "url": "https://m3u8.channel.dzsm.com/nmip-media/channellive/channel101257/playlist.m3u8"
+    },
+    {
+      "name": "资阳新闻综合",
+      "url": "http://www.zyrb.com.cn/#/bD074b747F?pkey="
+    },
+    {
+      "name": "甘孜综合",
+      "url": "https://www.ganzitv.com/cms/tv"
+    },
+    {
+      "name": "凉山新闻综合",
+      "url": "https://tvlive.i0834.cn/nmip-media/channellive/channel114103/playlist.m3u8"
+    },
+    {
+      "name": "凉山彝语综合",
+      "url": "https://tvlive.i0834.cn/nmip-media/channellive/channel115044/playlist.m3u8"
+    },
+    {
+      "name": "雅安新闻综合",
+      "url": "https://www.beiww.com/shiting"
+    },
+    {
+      "name": "绵阳新闻综合",
+      "url": "https://myntv.cn/html/zb/mytv1.asp"
+    },
+    {
+      "name": "绵阳科教生活",
+      "url": "https://myntv.cn/html/zb/mytv2.asp"
+    }
+  ]
+}

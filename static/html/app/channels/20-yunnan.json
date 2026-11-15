@@ -1,0 +1,58 @@
+{
+  "tag": "yunnan",
+  "name": "云南",
+  "channels": [
+    {
+      "name": "云南卫视",
+      "url": "https://www.yntv.cn/mobile/live.html"
+    },
+    {
+      "name": "云南都市",
+      "url": "https://www.yntv.cn/mobile/live.html?ujs=JCQoIiN5dW5uYW5kdXNoaSIpLmNsaWNrKCk="
+    },
+    {
+      "name": "云南娱乐",
+      "url": "https://www.yntv.cn/mobile/live.html?ujs=JCQoIiN5dW5uYW55dWxlIikuY2xpY2soKQ=="
+    },
+    {
+      "name": "云南康旅",
+      "url": "https://www.yntv.cn/mobile/live.html?ujs=JCQoIiN5dW5uYW5nb25nZ29uZyIpLmNsaWNrKCk="
+    },
+    {
+      "name": "云南少儿",
+      "url": "https://www.yntv.cn/mobile/live.html?ujs=JCQoIiN5dW5uYW5zaGFvZXIiKS5jbGljaygp"
+    },
+    {
+      "name": "澜湄国际",
+      "url": "https://www.yntv.cn/mobile/live.html?ujs=JCQoIiN5dW5uYW5ndW9qaSIpLmNsaWNrKCk="
+    },
+    {
+      "name": "丽江新闻综合",
+      "url": "https://www.lijiang.cn/live/"
+    },
+    {
+      "name": "普洱新闻综合",
+      "url": "https://www.puerw.cn/col1992.html"
+    },
+    {
+      "name": "临沧新闻综合",
+      "url": "https://mtydazzle.yntv.cn/pages/liveDetails/detail.html/?companyId=lincang&_id=5f51fa40e4b04f16d0288832&isTest=no"
+    },
+    {
+      "name": "临沧科教",
+      "url": "https://mtydazzle.yntv.cn/pages/liveDetails/detail.html/?companyId=lincang&_id=5f51f80ee4b04f16d0288801&isTest=no"
+    },
+    {
+      "name": "西双版纳新闻综合",
+      "url": "https://channellive.xsbnw.cn/default/nmip-media/channellive/channel112526/playlist.m3u8"
+    },
+    {
+      "name": "西双版纳文化旅游",
+      "url": "https://channellive.xsbnw.cn/default/nmip-media/channellive/channel112694/playlist.m3u8"
+    },
+    {
+      "name": "红河新闻综合",
+      "url": "https://www.hh.cn/ynhhzMini/site/tv"
+    }
+  ]
+}

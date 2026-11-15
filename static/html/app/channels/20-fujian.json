@@ -1,0 +1,110 @@
+{
+  "tag": "fujian",
+  "name": "福建",
+  "channels": [
+    {
+      "name": "福建综合",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248990102917120&company_id=468&utaot=1"
+    },
+    {
+      "name": "东南卫视",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248966136664064&company_id=468&utaot=1"
+    },
+    {
+      "name": "福建乡村振兴公共",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248940467523584&company_id=468&utaot=1"
+    },
+    {
+      "name": "福建新闻",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248914378952704&company_id=468&utaot=1"
+    },
+    {
+      "name": "福建电视剧",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248891478052864&company_id=468&utaot=1"
+    },
+    {
+      "name": "福建旅游",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248752898248704&company_id=468&utaot=1"
+    },
+    {
+      "name": "福建经济",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248614498799616&company_id=468&utaot=1"
+    },
+    {
+      "name": "福建文体",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248584991870976&company_id=468&utaot=1"
+    },
+    {
+      "name": "福建少儿",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248553475870720&company_id=468&utaot=1"
+    },
+    {
+      "name": "海峡卫视",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=665248523855695872&company_id=468&utaot=1"
+    },
+    {
+      "name": "厦门卫视",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=727571808803282944&company_id=468&utaot=1"
+    },
+    {
+      "name": "福州新闻综合",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=731087090473676800&company_id=468&utaot=1"
+    },
+    {
+      "name": "福州生活",
+      "url": "https://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+    },
+    {
+      "name": "福建文体",
+      "url": "https://live.zohi.tv/video/s10001-fztv-4/index.m3u8"
+    },
+    {
+      "name": "泉州新闻综合",
+      "url": "https://www.qztv.cn/index/Medias/index/media_id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKowoHCoQ/stream_name/news.html"
+    },
+    {
+      "name": "泉州闽南语",
+      "url": "https://www.qztv.cn/index/Medias/index/media_id/wq95wqbDnMKyd8KiwqzChnt0w5nChcKofcKh/stream_name/mny.html"
+    },
+    {
+      "name": "漳州新闻综合",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=727214415649083392&company_id=468&utaot=1"
+    },
+    {
+      "name": "龙岩综合",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=727212352215093248&company_id=468&utaot=1"
+    },
+    {
+      "name": "三明综合",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=727216678547394560&company_id=468&utaot=1"
+    },
+    {
+      "name": "南平综合",
+      "url": "https://www.fjtv.net/front-cloudlive-manage-h5/index.html?id=727216450918322176&company_id=468&utaot=1"
+    },
+    {
+      "name": "莆田新闻综合",
+      "url": "https://www.ptbtv.com/4?_hgOutLink=live/livedetail&channel_id=4"
+    },
+    {
+      "name": "莆田文旅生活",
+      "url": "https://www.ptbtv.com/5?_hgOutLink=live/livedetail&channel_id=5"
+    },
+    {
+      "name": "仙游综合",
+      "url": "https://www.ptbtv.com/6?_hgOutLink=live/livedetail&channel_id=6"
+    },
+    {
+      "name": "宁德新闻综合",
+      "url": "http://share.nddst.com/?_hgOutLink=live/livedetail&channel_id=41"
+    },
+    {
+      "name": "宁德文化旅游",
+      "url": "http://share.nddst.com/?_hgOutLink=live/livedetail&channel_id=42"
+    },
+    {
+      "name": "平潭新闻综合",
+      "url": "https://web.guangdianyun.tv/tv/907?uin=1118&utaot=1&ujs=X3R2RnVuYy5jaGVjayhmdW5jdGlvbiAoKXtyZXR1cm4gJCQoIiNmb2xsb3ctc2tpbiIpLmxlbmd0aD4wfSxmdW5jdGlvbiAoKXskJCgiI2ZvbGxvdy1za2luIikucmVtb3ZlKCk7fSk7"
+    }
+  ]
+}

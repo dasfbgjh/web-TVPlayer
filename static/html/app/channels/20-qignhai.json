@@ -1,0 +1,26 @@
+{
+  "tag": "qignhai",
+  "name": "青海",
+  "channels": [
+    {
+      "name": "青海卫视",
+      "url": "https://h5.qhbtv.com.cn/front-cloudlive-manage-h5/index.html?id=786181204964564992&company_id=1075&utaot=1"
+    },
+    {
+      "name": "青海经视",
+      "url": "https://h5.qhbtv.com.cn/front-cloudlive-manage-h5/index.html?id=786227316454875136&company_id=1075&utaot=1"
+    },
+    {
+      "name": "青海都市",
+      "url": "https://h5.qhbtv.com.cn/front-cloudlive-manage-h5/index.html?id=786227009616371712&company_id=1075&utaot=1"
+    },
+    {
+      "name": "西宁新闻综合",
+      "url": "https://xiningbcnew.zainanjing365.com/share/live/detailTv?resourceId=5&appscheme=gdmm-zhangshangxining"
+    },
+    {
+      "name": "西宁生活服务",
+      "url": "https://xiningbcnew.zainanjing365.com/share/live/detailTv?resourceId=6&appscheme=gdmm-zhangshangxining"
+    }
+  ]
+}

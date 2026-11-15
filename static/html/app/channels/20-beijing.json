@@ -1,0 +1,38 @@
+{
+  "tag": "beijing",
+  "name": "北京",
+  "channels": [
+    {
+      "name": "北京卫视",
+      "url": "https://www.btime.com/btv/btvsy_index?tag=0"
+    },
+    {
+      "name": "北京文艺",
+      "url": "https://www.btime.com/btv/btvsy_index?tag=1"
+    },
+    {
+      "name": "北京纪实科教",
+      "url": "https://www.btime.com/btv/btvsy_index?tag=2"
+    },
+    {
+      "name": "北京影视",
+      "url": "https://www.btime.com/btv/btvsy_index?tag=3"
+    },
+    {
+      "name": "北京财经",
+      "url": "https://www.btime.com/btv/btvsy_index?tag=4"
+    },
+    {
+      "name": "北京体育",
+      "url": "https://www.btime.com/btv/btvsy_index?tag=5"
+    },
+    {
+      "name": "北京生活",
+      "url": "https://www.btime.com/btv/btvsy_index?tag=6"
+    },
+    {
+      "name": "北京新闻",
+      "url": "https://www.btime.com/btv/btvsy_index?tag=7"
+    }
+  ]
+}

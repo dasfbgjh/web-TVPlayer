@@ -1,0 +1,98 @@
+{
+  "tag": "nmtv",
+  "name": "内蒙古",
+  "channels": [
+    {
+      "name": "内蒙古卫视",
+      "url": "https://www.nmtv.cn/liveTv?tag=内蒙古卫视"
+    },
+    {
+      "name": "内蒙古新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=新闻综合"
+    },
+    {
+      "name": "内蒙古经济生活",
+      "url": "https://www.nmtv.cn/liveTv?tag=经济生活"
+    },
+    {
+      "name": "内蒙古文体娱乐",
+      "url": "https://www.nmtv.cn/liveTv?tag=文体娱乐"
+    },
+    {
+      "name": "内蒙古农牧",
+      "url": "https://www.nmtv.cn/liveTv?tag=农牧频道"
+    },
+    {
+      "name": "内蒙古蒙语卫视",
+      "url": "https://www.nmtv.cn/liveTv?tag=内蒙古蒙古语卫视"
+    },
+    {
+      "name": "内蒙古蒙语文化",
+      "url": "https://www.nmtv.cn/liveTv?tag=内蒙古蒙古语文化"
+    },
+    {
+      "name": "呼和浩特新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=呼和浩特"
+    },
+    {
+      "name": "包头新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=包头"
+    },
+    {
+      "name": "乌海新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=乌海"
+    },
+    {
+      "name": "赤峰新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=赤峰"
+    },
+    {
+      "name": "呼伦贝尔新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=呼伦贝尔"
+    },
+    {
+      "name": "兴安盟新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=兴安盟"
+    },
+    {
+      "name": "通辽新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=通辽"
+    },
+    {
+      "name": "锡林郭勒新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=锡林郭勒"
+    },
+    {
+      "name": "阿拉善新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=阿拉善"
+    },
+    {
+      "name": "鄂尔多斯新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=鄂尔多斯"
+    },
+    {
+      "name": "巴彦淖尔新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=巴彦淖尔"
+    },
+    {
+      "name": "乌兰察布新闻综合",
+      "url": "https://www.nmtv.cn/liveTv?tag=乌兰察布"
+    },
+    {
+      "name": "乌海都市生活",
+      "url": "https://app.wuhainews.org.cn/folder17/share/live/?channel_id=9"
+    },
+    {
+      "name": "赤峰经济服务",
+      "url": "http://h5.cfrmw.cn/front-cloudlive-manage-h5/index.html?id=722728110696456192&company_id=1073#/"
+    },
+    {
+      "name": "赤峰影视娱乐",
+      "url": "http://h5.cfrmw.cn/front-cloudlive-manage-h5/index.html?id=722728404075438080&company_id=1073#/"
+    },
+    {
+      "name": "乌兰察布经济生活",
+      "url": "https://res.wrbtv.cn/html/rft/live.html?channelId=f5c8509c3b7b4c76b691d1863be29d27&type=1&siteId=82dcdad6b80b4f2d8a13067e5fce2e7a&shareAppId=82dcdad6b80b4f2d8a13067e5fce2e7a"
+    }
+  ]
+}

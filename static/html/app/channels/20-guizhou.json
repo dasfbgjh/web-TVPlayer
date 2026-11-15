@@ -1,0 +1,42 @@
+{
+  "tag": "guizhou",
+  "name": "贵州",
+  "channels": [
+    {
+      "name": "贵州卫视",
+      "url": "https://www.gzstv.com/tv/ch01?utao=1"
+    },
+    {
+      "name": "贵州公共",
+      "url": "https://www.gzstv.com/tv/ch02?utao=1"
+    },
+    {
+      "name": "贵州影视文艺",
+      "url": "https://www.gzstv.com/tv/ch03?utao=1"
+    },
+    {
+      "name": "贵州大众生活",
+      "url": "https://www.gzstv.com/tv/ch04?utao=1"
+    },
+    {
+      "name": "贵州生态·乡村",
+      "url": "https://www.gzstv.com/tv/ch05?utao=1"
+    },
+    {
+      "name": "贵州科教健康",
+      "url": "https://www.gzstv.com/tv/ch06?utao=1"
+    },
+    {
+      "name": "贵州移动电视",
+      "url": "https://www.gzstv.com/tv/ch13?utao=1"
+    },
+    {
+      "name": "黔南新闻综合",
+      "url": "http://m.qntv.net/cms-tv"
+    },
+    {
+      "name": "安顺新闻综合",
+      "url": "https://www.gzastv.cn/live/live.shtml"
+    }
+  ]
+}

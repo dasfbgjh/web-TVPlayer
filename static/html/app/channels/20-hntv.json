@@ -1,0 +1,166 @@
+{
+  "tag": "hntv",
+  "name": "河南",
+  "channels": [
+    {
+      "name": "河南卫视",
+      "url": "https://static.hntv.tv/kds/#/"
+    },
+    {
+      "name": "河南新闻",
+      "url": "https://static.hntv.tv/total/television/?id=149&u-link=1"
+    },
+    {
+      "name": "河南都市",
+      "url": "https://www.hndyjyfw.gov.cn/livePlay.html?u=14"
+    },
+    {
+      "name": "河南民生",
+      "url": "https://www.hndyjyfw.gov.cn/livePlay.html?u=15"
+    },
+    {
+      "name": "河南梨园",
+      "url": "https://www.hndyjyfw.gov.cn/livePlay.html?u=16"
+    },
+    {
+      "name": "河南法治",
+      "url": "https://static.hntv.tv/total/television/?id=147&u-link=1"
+    },
+    {
+      "name": "河南公共",
+      "url": "https://static.hntv.tv/total/television/?id=151&u-link=1"
+    },
+    {
+      "name": "河南乡村",
+      "url": "https://static.hntv.tv/total/television/?id=152&u-link=1"
+    },
+    {
+      "name": "河南电视剧",
+      "url": "https://static.hntv.tv/total/television/?id=148&u-link=1"
+    },
+    {
+      "name": "河南文物宝库",
+      "url": "https://static.hntv.tv/total/television/?id=155&u-link=1"
+    },
+    {
+      "name": "河南武术世界",
+      "url": "https://static.hntv.tv/total/television/?id=156&u-link=1"
+    },
+    {
+      "name": "河南曲艺",
+      "url": "https://static.hntv.tv/total/television/?id=157&u-link=1"
+    },
+    {
+      "name": "河南移动戏曲",
+      "url": "https://static.hntv.tv/total/television/?id=163&u-link=1"
+    },
+    {
+      "name": "河南象视界",
+      "url": "https://static.hntv.tv/total/television/?id=183&u-link=1"
+    },
+    {
+      "name": "河南国学",
+      "url": "https://static.hntv.tv/total/television/?id=194&u-link=1"
+    },
+    {
+      "name": "郑州综合",
+      "url": "https://static.hntv.tv/total/television/?id=197&u-link=1"
+    },
+    {
+      "name": "开封综合",
+      "url": "https://static.hntv.tv/total/television/?id=198&u-link=1"
+    },
+    {
+      "name": "洛阳综合",
+      "url": "https://static.hntv.tv/total/television/?id=204&u-link=1"
+    },
+    {
+      "name": "平顶山综合",
+      "url": "https://static.hntv.tv/total/television/?id=205&u-link=1"
+    },
+    {
+      "name": "安阳综合",
+      "url": "https://static.hntv.tv/total/television/?id=206&u-link=1"
+    },
+    {
+      "name": "鹤壁综合",
+      "url": "https://static.hntv.tv/total/television/?id=207&u-link=1"
+    },
+    {
+      "name": "新乡综合",
+      "url": "https://static.hntv.tv/total/television/?id=208&u-link=1"
+    },
+    {
+      "name": "焦作综合",
+      "url": "https://static.hntv.tv/total/television/?id=209&u-link=1"
+    },
+    {
+      "name": "濮阳综合",
+      "url": "https://static.hntv.tv/total/television/?id=219&u-link=1"
+    },
+    {
+      "name": "许昌综合",
+      "url": "https://static.hntv.tv/total/television/?id=220&u-link=1"
+    },
+    {
+      "name": "漯河综合",
+      "url": "https://static.hntv.tv/total/television/?id=221&u-link=1"
+    },
+    {
+      "name": "三门峡综合",
+      "url": "https://static.hntv.tv/total/television/?id=222&u-link=1"
+    },
+    {
+      "name": "南阳综合",
+      "url": "https://static.hntv.tv/total/television/?id=223&u-link=1"
+    },
+    {
+      "name": "商丘综合",
+      "url": "https://static.hntv.tv/total/television/?id=224&u-link=1"
+    },
+    {
+      "name": "信阳综合",
+      "url": "https://static.hntv.tv/total/television/?id=225&u-link=1"
+    },
+    {
+      "name": "驻马店综合",
+      "url": "https://static.hntv.tv/total/television/?id=227&u-link=1"
+    },
+    {
+      "name": "济源综合",
+      "url": "https://static.hntv.tv/total/television/?id=228&u-link=1"
+    },
+    {
+      "name": "信阳新闻综合",
+      "url": "https://www.xytv.cn/h5/pages/tv/detail?id=137"
+    },
+    {
+      "name": "信阳文旅",
+      "url": "https://www.xytv.cn/h5/pages/tv/detail?id=138"
+    },
+    {
+      "name": "开封新闻综合",
+      "url": "https://app.kftv.net.cn/tv?id=4576506160452924712&bundleID=8694949894473483736&type=1&tvType=1#"
+    },
+    {
+      "name": "开封文化旅游",
+      "url": "https://app.kftv.net.cn/tv?id=1373356224162401385&bundleID=8694949894473483736&type=1&tvType=1#"
+    },
+    {
+      "name": "安阳新闻综合",
+      "url": "https://share.aynews.net.cn/share/page/tvLive/?tvid=1&tvType=1&webTenId=1&origin=1"
+    },
+    {
+      "name": "安阳文旅",
+      "url": "https://share.aynews.net.cn/share/page/tvLive/?tvid=3&tvType=1&webTenId=1&origin=1"
+    },
+    {
+      "name": "焦作综合",
+      "url": "https://jiaozuo.dxhmt.cn/api/page/goLivePage?liveId=a15a6b9e3e1f435584f903641e85a975&personId=cbe111e3ca12486bb64ba9fc4ffe1c7b"
+    },
+    {
+      "name": "焦作公共",
+      "url": "https://jiaozuo.dxhmt.cn/api/page/goLivePage?liveId=6a8a51398cf44ad28bb7808afdc94f4d&personId=cbe111e3ca12486bb64ba9fc4ffe1c7b"
+    }
+  ]
+}

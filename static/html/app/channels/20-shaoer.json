@@ -1,0 +1,62 @@
+{
+  "tag": "shaoer",
+  "name": "少儿",
+  "channels": [
+    {
+      "name": "CCTV-14 少儿",
+      "url": "https://tv.cctv.com/live/cctvchild/"
+    },
+    {
+      "name": "浙江少儿",
+      "url": "https://www.cztv.com/liveTV/108"
+    },
+    {
+      "name": "山东少儿",
+      "url": "https://v.iqilu.com/live/sepd/"
+    },
+    {
+      "name": "优漫卡通",
+      "url": "https://live.jstv.com/?tag=优漫卡通"
+    },
+    {
+      "name": "南京少儿",
+      "url": "https://www.nbs.cn/live/?id=110095"
+    },
+    {
+      "name": "海南少儿",
+      "url": "https://service-app.hnntv.cn/AppEngine/appinfo/STHaiNan/share.html?userId=1&appId=STHaiNan&userId=1&channelId=7"
+    },
+    {
+      "name": "广东少儿",
+      "url": "https://www.gdtv.cn/tvChannelDetail/54"
+    },
+    {
+      "name": "嘉佳卡通",
+      "url": "https://www.gdtv.cn/tvChannelDetail/66"
+    },
+    {
+      "name": "哈哈炫动",
+      "url": "https://live.kankanews.com/huikan?id=9"
+    },
+    {
+      "name": "北京少儿",
+      "url": "https://www.btime.com/btv/btvsy_index?tag=8"
+    },
+    {
+      "name": "江西少儿",
+      "url": "https://www.jxntv.cn/live/?tag=5#/jxtv6"
+    },
+    {
+      "name": "内蒙少儿",
+      "url": "https://www.nmtv.cn/liveTv?tag=少儿频道"
+    },
+    {
+      "name": "深圳少儿",
+      "url": "https://www.sztv.com.cn/dianshi.shtml?id=7881"
+    },
+    {
+      "name": "金鹰卡通",
+      "url": "https://www.mgtv.com/live/?tag=金鹰卡通"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "tag": "hlj",
+  "name": "黑龙江",
+  "channels": [
+    {
+      "name": "黑龙江卫视",
+      "url": "https://idclive.hljtv.com:4430/live/hljws_own.m3u8"
+    },
+    {
+      "name": "黑龙江文体",
+      "url": "https://idclive.hljtv.com:4430/live/hljwy_hd.m3u8"
+    },
+    {
+      "name": "黑龙江影视",
+      "url": "https://idclive.hljtv.com:4430/live/hljys_hd.m3u8"
+    },
+    {
+      "name": "黑龙江新闻法治",
+      "url": "https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8"
+    },
+    {
+      "name": "黑龙江都市",
+      "url": "https://idclive.hljtv.com:4430/live/dushi_hd.m3u8"
+    },
+    {
+      "name": "黑龙江农业·科技",
+      "url": "https://idclive.hljtv.com:4430/live/hljgg_hd.m3u8"
+    },
+    {
+      "name": "黑龙江少儿",
+      "url": "https://idclive.hljtv.com:4430/live/hljse_hd.m3u8"
+    },
+    {
+      "name": "哈尔滨新闻综合",
+      "url": "https://www.hrbtv.net/folder79/folder81/"
+    },
+    {
+      "name": "哈尔滨生活",
+      "url": "https://www.hrbtv.net/folder79/folder85/"
+    },
+    {
+      "name": "哈尔滨影视",
+      "url": "https://www.hrbtv.net/folder79/folder87/"
+    },
+    {
+      "name": "齐齐哈尔新闻综合",
+      "url": "https://www.qqhrnews.cn/p/qiqihaerxinwen.html"
+    },
+    {
+      "name": "齐齐哈尔经济·法治",
+      "url": "https://www.qqhrnews.cn/p/jingjifazhipindao.html"
+    },
+    {
+      "name": "绥化新闻综合",
+      "url": "https://liveplaysr.dbw.cn/lsdream/amzPoBP/1000/live.m3u8"
+    }
+  ]
+}

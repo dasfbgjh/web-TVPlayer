@@ -1,0 +1,58 @@
+{
+  "tag": "jltv",
+  "name": "吉林",
+  "channels": [
+    {
+      "name": "吉林卫视",
+      "url": "https://www.jlntv.cn/tv?tag=0"
+    },
+    {
+      "name": "吉林都市",
+      "url": "https://www.jlntv.cn/tv?tag=1"
+    },
+    {
+      "name": "吉林生活",
+      "url": "https://www.jlntv.cn/tv?tag=2"
+    },
+    {
+      "name": "吉林影视",
+      "url": "https://www.jlntv.cn/tv?tag=3"
+    },
+    {
+      "name": "吉林乡村",
+      "url": "https://www.jlntv.cn/tv?tag=4"
+    },
+    {
+      "name": "吉林综艺·文化",
+      "url": "https://www.jlntv.cn/tv?tag=5"
+    },
+    {
+      "name": "长春综合",
+      "url": "https://chinactv.com/live/1442880654565093377.html"
+    },
+    {
+      "name": "长春文旅体育",
+      "url": "https://chinactv.com/live/1442880767035355137.html"
+    },
+    {
+      "name": "长春市民生活",
+      "url": "https://chinactv.com/live/1442880854423678977.html"
+    },
+    {
+      "name": "延边卫视",
+      "url": "https://www.yb983.com/cys/index.html"
+    },
+    {
+      "name": "吉林市新闻综合",
+      "url": "http://new.jlwlq.com/wap/live/tv_xwzh.html"
+    },
+    {
+      "name": "四平新闻综合",
+      "url": "http://evfh-www.plus.jlntv.cn/siping/folder134/folder158"
+    },
+    {
+      "name": "延边朝语综合",
+      "url": "https://www.iyb983.cn/live/index.html"
+    }
+  ]
+}

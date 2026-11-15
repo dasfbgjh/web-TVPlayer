@@ -1,0 +1,155 @@
+{
+  "tag": "movie",
+  "name": "影视剧",
+  "channels": [
+    {
+      "name": "西游记",
+      "url": "https://tv.cctv.com/2014/07/16/VIDE1405487347374903.shtml?spm=C55853485115.PN6hjciJxJ1y.0.0"
+    },
+    {
+      "name": "西游记续集",
+      "url": "https://www.bilibili.com/bangumi/play/ss33623?bsource=bing_ogv&from_spmid=666.25.series.0"
+    },
+    {
+      "name": "红楼梦",
+      "url": "https://www.bilibili.com/bangumi/play/ep327843?bsource=bing_ogv"
+    },
+    {
+      "name": "三国演义",
+      "url": "https://www.bilibili.com/bangumi/play/ss33626?from_spmid=666.8.hotlist.0"
+    },
+    {
+      "name": "水浒传",
+      "url": "https://www.bilibili.com/bangumi/play/ss33625?from_spmid=666.8.hotlist.2"
+    },
+    {
+      "name": "武林外传",
+      "url": "https://tv.cctv.com/2014/07/27/VIDE1406399770522952.shtml?spm=C55853485115.PN6hjciJxJ1y.0.0"
+    },
+    {
+      "name": "神探狄仁杰 第一部",
+      "url": "https://tv.cctv.com/2010/01/08/VIDE1354264601268382.shtml?spm=C28340.Pu9TN9YUsfNZ.S93183.64"
+    },
+    {
+      "name": "神探狄仁杰 第二部",
+      "url": "https://tv.cctv.com/2009/12/18/VIDE1355686983321456.shtml?spm=C55853485115.PN6hjciJxJ1y.0.0"
+    },
+    {
+      "name": "神探狄仁杰 第三部",
+      "url": "https://tv.cctv.com/2010/01/08/VIDE1355678987877709.shtml?spm=C28340.Pu9TN9YUsfNZ.S93183.52"
+    },
+    {
+      "name": "大宋提刑官",
+      "url": "https://www.ixigua.com/6551332131417620995?id=6551333775337325060&logTag=15cb05a143bde8073307",
+      "ua": "mobile"
+    },
+    {
+      "name": "铁齿铜牙纪晓岚第一部",
+      "url": "https://www.iqiyi.com/v_19rrj60tt0.html"
+    },
+    {
+      "name": "铁齿铜牙纪晓岚第二部",
+      "url": "https://www.iqiyi.com/v_19rrj666t0.html"
+    },
+    {
+      "name": "铁齿铜牙纪晓岚第三部",
+      "url": "https://www.iqiyi.com/v_19rrj67xmg.html"
+    },
+    {
+      "name": "宰相刘罗锅",
+      "url": "https://www.iqiyi.com/v_19rrjepq1g.html"
+    },
+    {
+      "name": "家有儿女第一部",
+      "url": "https://tv.cctv.com/2010/06/11/VIDE1354275213640260.shtml?spm=C55853485115.PfwqIbPuFErM.0.0"
+    },
+    {
+      "name": "家有儿女第二部",
+      "url": "https://tv.cctv.com/2010/06/11/VIDE1392021556292743.shtml?spm=C55853485115.PPZpkqY0JvSB.0.0"
+    },
+    {
+      "name": "家有儿女第四部",
+      "url": "https://tv.cctv.com/2012/05/01/VIDE1355968298442281.shtml?spm=C55853485115.PfwqIbPuFErM.0.0"
+    },
+    {
+      "name": "济公",
+      "url": "https://www.iqiyi.com/v_19rr8ng3zk.html"
+    },
+    {
+      "name": "CHC电影",
+      "url": "http://183.237.95.108:9901/tsfile/live/1008_1.m3u8?key=txiptv&playlive=0&authid=0"
+    },
+    {
+      "name": "东阳影视生活",
+      "url": "http://l.cztvcloud.com/channels/lantian/SXdongyang1/720p.m3u8"
+    },
+    {
+      "name": "人在囧途",
+      "url": "https://vip.ffzy-play.com/20221018/1953_2d6ba500/index.m3u8"
+    },
+    {
+      "name": "人在囧途之泰囧",
+      "url": "https://vip.ffzy-play.com/20221018/1951_47e1adc8/index.m3u8"
+    },
+    {
+      "name": "人在囧途之港囧",
+      "url": "https://vip.ffzy-play7.com/20230112/11082_fde1a94d/index.m3u8"
+    },
+    {
+      "name": "倩女幽魂人间道",
+      "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5250634317044855747_hlsb.m3u8"
+    },
+    {
+      "name": "倩女幽魂妖魔道",
+      "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5232901391302199073_hlsb.m3u8"
+    },
+    {
+      "name": "倩女幽魂道道道",
+      "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5216294367991385255_hlsb.m3u8"
+    },
+    {
+      "name": "南宁影视娱乐",
+      "url": "http://hls.nntv.cn/nnlive/YSYL_244.m3u8"
+    },
+    {
+      "name": "哈尔滨影视",
+      "url": "http://stream.hrbtv.net/yspd/sd/live.m3u8?zheild"
+    },
+    {
+      "name": "寒战",
+      "url": "https://vip.ffzy-play6.com/20221019/157_bf0740ee/index.m3u8"
+    },
+    {
+      "name": "我不是药神",
+      "url": "https://vip.ffzy-play1.com/20221018/478_c3afed66/index.m3u8"
+    },
+    {
+      "name": "拆弹专家1",
+      "url": "https://vip.ffzy-online.com/20221015/719_80ff87c2/index.m3u8"
+    },
+    {
+      "name": "拆弹专家2",
+      "url": "https://vip.ffzy-online.com/20221015/722_e32c42bc/index.m3u8"
+    },
+    {
+      "name": "浙江教科影视",
+      "url": "http://ali-m-l.cztv.com/channels/lantian/channel04/1080p.m3u8"
+    },
+    {
+      "name": "让子弹飞",
+      "url": "https://vip.ffzy-play7.com/20230116/11563_b9f44814/index.m3u8"
+    },
+    {
+      "name": "韩国电影1",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=595"
+    },
+    {
+      "name": "韩国电影2",
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=743"
+    },
+    {
+      "name": "龙门飞甲",
+      "url": "http://jsmov2.a.yximgs.com/bs3/video-hls/5203346449046555193_hlsb.m3u8"
+    }
+  ]
+}
