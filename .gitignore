@@ -22,3 +22,4 @@ CMakeUserPresets.json
 /build
 /appInfo/output
 /bin
+/resource/output

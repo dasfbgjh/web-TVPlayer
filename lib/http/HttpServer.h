@@ -101,6 +101,8 @@ public:
     bool listen( const std::string &host = "0.0.0.0", unsigned short port = 8080 );
     void stop();
 
+    unsigned short port() const;
+
     asio::io_context &getIoContext();
 
 private:
@@ -125,6 +127,7 @@ private:
     std::vector<Middleware> m_middlewares;
     std::string m_staticDir;
     bool m_running = false;
+    unsigned short m_port = 0;
 };
 
 } // namespace http
